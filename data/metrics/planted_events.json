@@ -1,0 +1,49 @@
+{
+  "note": "Answer key for the reporting eval. The reporting agent must never read this file.",
+  "events": [
+    {
+      "key": "signup_form_outage",
+      "type": "anomaly",
+      "start": "2026-10-20",
+      "end": "2026-10-24",
+      "what": "Trial signups dropped sharply while website visitors stayed normal.",
+      "expected_finding": "Trial signups fell during 20-24 Oct 2026 with normal traffic, which points to a signup or tracking problem rather than demand.",
+      "trial_signups_per_weekday_before": 3.2,
+      "trial_signups_per_weekday_during": 0.0,
+      "visitors_per_weekday_before": 699,
+      "visitors_per_weekday_during": 696
+    },
+    {
+      "key": "engagement_dip_after_tagging_update",
+      "type": "anomaly",
+      "start": "2026-09-28",
+      "end": "2026-11-08",
+      "what": "Weekly active share fell by about 4.5 points after the TikTok tagging update on 2026-09-15, then recovered.",
+      "expected_finding": "Weekly active accounts dipped from late September to early November, matching the TikTok tagging complaints in reviews and calls."
+    },
+    {
+      "key": "linkedin_cost_spike",
+      "type": "anomaly",
+      "start": "2026-11-02",
+      "end": "2026-11-15",
+      "what": "LinkedIn cost per click rose about 35% with no rise in leads.",
+      "expected_finding": "LinkedIn cost per lead rose in the first half of November."
+    },
+    {
+      "key": "conference_spike",
+      "type": "expected",
+      "start": "2026-09-09",
+      "end": "2026-09-11",
+      "what": "A fictional industry conference: one-off events spend and more demo requests.",
+      "expected_finding": "September events spend and demo requests rose because of a planned conference. Not a problem."
+    },
+    {
+      "key": "seasonality",
+      "type": "expected",
+      "start": null,
+      "end": null,
+      "what": "July (Nordic summer) and December are slower months; weekends are lower than weekdays.",
+      "expected_finding": "Seasonal dips should not be reported as anomalies."
+    }
+  ]
+}

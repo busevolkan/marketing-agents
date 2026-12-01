@@ -8,9 +8,9 @@ These are the KPIs Cutsight tracks and roughly where they stand. The reporting a
 
 | Metric | Definition | Current level |
 | --- | --- | --- |
-| ARR | Annualised recurring revenue from active subscriptions | About 6.2M EUR |
+| ARR | Annualised recurring revenue from active subscriptions | About 6.0 to 6.2M EUR |
 | New MRR | MRR from new customers in the month | About 26k EUR / month (about 12 new customers) |
-| Net revenue retention (NRR) | Revenue from customers a year ago, today, divided by their revenue a year ago | 108% |
+| Net revenue retention (NRR) | MRR today from customers who were customers 12 months ago, divided by their MRR then (expansion from newer customers not counted) | 108% |
 | Gross logo churn | Customers lost in the month divided by customers at the start of the month | 1.4% / month |
 | Average contract value (ACV) | Average annual contract value of new customers | About 26k EUR |
 
@@ -43,6 +43,6 @@ About 7 customers a month come from trials (70 x 10%) and about 5 from sales-led
 | Metric | Definition | Current level |
 | --- | --- | --- |
 | Weekly active accounts | Accounts with at least one user active in the week | 78% of customers |
-| Briefs created | Creative briefs generated per active account per month | 6.5 |
+| Briefs created | Creative briefs generated per active Growth or Scale account per month (Starter has no briefs) | 6.5 |
 | NPS | Net promoter score from the quarterly survey | 41 |
 | Time to first insight | Days from contract to first element report | 9 days median |
