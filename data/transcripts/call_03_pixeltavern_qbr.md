@@ -1,6 +1,6 @@
 ---
 call_id: C03
-date: 2026-06-20
+date: 2026-06-19
 account: Pixel Tavern Games
 segment: Mobile games
 plan: Scale

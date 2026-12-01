@@ -13,7 +13,7 @@ attendees:
 
 > Cutsight is a fictional company created for this portfolio. All data is synthetic or from public datasets. All people and companies in this transcript are fictional.
 
-**[00:00] Lena:** Hi Aino, thanks for joining. Your annual Starter plan renews in mid-December, so I wanted to check in and see how things are going.
+**[00:00] Lena:** Hi Aino, thanks for joining. Your six-month Starter term ends in mid-December, so I wanted to check in and see how things are going.
 
 **[00:09] Aino:** Thanks, Lena. I'll be honest with you from the start. I'm not sure we'll renew.
 
@@ -37,7 +37,7 @@ attendees:
 
 **[01:36] Aino:** I appreciate the honesty.
 
-**[01:38] Lena:** There are two things I can offer. First, I can move you to a monthly Starter plan instead of annual, so you're not locked in for a year if something changes. Second, I can give you a 30-day trial of Growth, so you can see your TikTok ads in Cutsight and decide if the value is there.
+**[01:38] Lena:** There are two things I can offer. First, I can move you to a monthly Starter plan instead of another six-month term, so you're not locked in if something changes. Second, I can give you a 30-day trial of Growth, so you can see your TikTok ads in Cutsight and decide if the value is there.
 
 **[01:55] Aino:** A trial is nice, but even if I love it, the price is the problem. I don't want to fall in love with something I can't pay for.
 

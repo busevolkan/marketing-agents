@@ -39,7 +39,7 @@ attendees:
 
 **[01:25] Omar:** Done. You'll see it from tomorrow. Anything else?
 
-**[01:29] Marco:** Good news, actually. I used the briefs for our November content push. The brief said instructor-led hooks plus a clear "start free trial" CTA in the last two seconds. We made eight ads from that brief, and five of them are now in our top ten for cost per trial.
+**[01:29] Marco:** Good news, actually. I used the briefs for our October content push. The brief said instructor-led hooks plus a clear "start free trial" CTA in the last two seconds. We made eight ads from that brief, and five of them are now in our top ten for cost per trial.
 
 **[01:45] Omar:** That's a great result.
 

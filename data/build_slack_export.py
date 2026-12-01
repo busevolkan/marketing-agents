@@ -110,7 +110,7 @@ M = [
     ("product-updates", "2026-11-05 16:22", "U06OMAR", "Nordbloom sent static examples back in July too. I'll ask if they want to join.", "static", None, {}),
     ("product-updates", "2026-11-06 14:45", "U08TOMAS", "Fast-cut and text overlay fixes for TikTok are live, earlier than planned. We re-checked Pixel Tavern's 50 sample ads: hook accuracy is back to 92%.", None, "fastcut", {"tada": 6}),
     ("product-updates", "2026-11-06 14:58", "U06OMAR", "Messaged Ravi at Pixel Tavern and Marco at Lumo Fit. Both are happy.", "fastcut", None, {"heart": 2}),
-    ("product-updates", "2026-11-20 11:00", "U10AKSELI", "Brand workspaces are confirmed for Q1: separate spaces per brand with their own users, tag sets and alerts, plus a group view. This came up in three calls with Pixel Tavern and Arka this year. Arka will be an early access customer.", None, "brands", {"rocket": 5}),
+    ("product-updates", "2026-11-20 11:00", "U10AKSELI", "Brand workspaces are confirmed for Q1: separate spaces per brand with their own users, tag sets and alerts, plus a group view. This came up in two calls this year, with Pixel Tavern in June and Arka in September. Arka will be an early access customer.", None, "brands", {"rocket": 5}),
     ("product-updates", "2026-11-20 11:12", "U05LENA", "This is a big deal for multi-brand groups. Arka signed Scale for all four brands this week, partly because of this.", "brands", None, {"tada": 3}),
     ("product-updates", "2026-11-20 11:20", "U06OMAR", "Pixel Tavern asked for the same thing in June. They mentioned they might bring another label's games onto Cutsight if we had it.", "brands", None, {}),
 

@@ -25,6 +25,8 @@
 2. Pre-launch scoring: predict how a new creative will perform before it goes live
 3. Creator marketplace integration for UGC briefs
 4. Incrementality view that combines creative tags with lift-test results
+5. Brand workspaces (Q1 2027): separate spaces per brand with their own users, tag sets and alerts, plus a group view
+6. Static tagging update (early 2027): offer type, price shown and layout for static and carousel ads
 
 ## Known weak spots
 - Onboarding takes 2 to 3 weeks for brands with messy ad naming

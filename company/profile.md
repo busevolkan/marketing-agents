@@ -13,7 +13,7 @@ Cutsight shows B2C brands which parts of their ads drive results, and what to ma
 | HQ | Helsinki, Finland, with a second office in Berlin |
 | Headcount | 85 |
 | Funding | Seed 2022 (3M EUR), Series A 2024 (14M EUR) |
-| Customers | About 240 brands |
+| Customers | 235 brands |
 | ARR | About 6.1M EUR |
 | Business model | SaaS subscription, priced by monthly ad spend analysed |
 
@@ -31,7 +31,7 @@ In-house growth and creative teams at consumer brands and apps spending roughly 
 | Growth | 2,400 EUR / month | Up to 600k EUR / month | 10 ad accounts, Meta + TikTok + YouTube, 10 seats, creative briefs |
 | Scale | Custom (from 6,000 EUR / month) | Unlimited | Unlimited accounts, SSO, data export to warehouse, dedicated CSM |
 
-Annual contracts get two months free. A 14-day trial is available on Starter and Growth.
+Plans are billed monthly, on a six-month term, or annually (annual contracts get two months free). A 14-day trial is available on Starter and Growth.
 
 ## Teams
 Product and engineering (40), go-to-market (sales, marketing, partnerships: 22), customer success and support (14), operations (9).

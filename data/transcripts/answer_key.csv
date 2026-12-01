@@ -1,13 +1,13 @@
-call_id,date,account,plan,themes,call_only_themes,account_signal
-C01,2026-06-12,Nordbloom Skincare,Trial,element_reports_love|starter_pricing_confusion,,new_business
-C02,2026-07-03,Nordbloom Skincare,Growth,onboarding_slow|element_reports_love|static_tagging_weak|briefs_save_time,,healthy
-C03,2026-06-20,Pixel Tavern Games,Scale,briefs_save_time|fatigue_alerts_useful,multi_brand_workspaces,expansion
-C04,2026-10-14,Pixel Tavern Games,Scale,tiktok_tagging_accuracy,,escalation
-C05,2026-07-08,Kotiin Home,Starter,starter_pricing_confusion|element_reports_love,,at_risk
-C06,2026-11-18,Kotiin Home,Starter,starter_pricing_confusion,,churn_risk
-C07,2026-08-22,Freshfold Meals,Growth,fatigue_alerts_useful|static_tagging_weak|element_reports_love|briefs_save_time,,healthy
-C08,2026-11-05,Freshfold Meals,Growth,fatigue_alerts_useful|briefs_save_time|static_tagging_weak,warehouse_export,expansion
-C09,2026-09-16,Lumo Fit,Growth,element_reports_love,,healthy
-C10,2026-10-28,Lumo Fit,Growth,tiktok_tagging_accuracy|briefs_save_time,,healthy
-C11,2026-09-10,Arka Apparel Group,Growth,element_reports_love|csm_support_praise,multi_brand_workspaces|warehouse_export,expansion
-C12,2026-11-25,Arka Apparel Group,Scale,csm_support_praise,multi_brand_workspaces,expansion
+call_id,date,account,plan,themes,call_only_themes,account_signal,optional_themes
+C01,2026-06-12,Nordbloom Skincare,Trial,element_reports_love|starter_pricing_confusion,,new_business,
+C02,2026-07-03,Nordbloom Skincare,Growth,onboarding_slow|element_reports_love|static_tagging_weak|briefs_save_time,,healthy,
+C03,2026-06-19,Pixel Tavern Games,Scale,briefs_save_time|fatigue_alerts_useful,multi_brand_workspaces,expansion,
+C04,2026-10-14,Pixel Tavern Games,Scale,tiktok_tagging_accuracy|briefs_save_time|fatigue_alerts_useful,,escalation,
+C05,2026-07-08,Kotiin Home,Starter,starter_pricing_confusion|element_reports_love,,at_risk,csm_support_praise
+C06,2026-11-18,Kotiin Home,Starter,starter_pricing_confusion|element_reports_love|csm_support_praise,,churn_risk,
+C07,2026-08-21,Freshfold Meals,Growth,fatigue_alerts_useful|static_tagging_weak|element_reports_love|briefs_save_time,,healthy,
+C08,2026-11-05,Freshfold Meals,Growth,fatigue_alerts_useful|briefs_save_time|static_tagging_weak,warehouse_export,expansion,
+C09,2026-09-16,Lumo Fit,Growth,element_reports_love,,healthy,briefs_save_time
+C10,2026-10-28,Lumo Fit,Growth,tiktok_tagging_accuracy|briefs_save_time,,healthy,
+C11,2026-09-10,Arka Apparel Group,Growth,element_reports_love|csm_support_praise,multi_brand_workspaces|warehouse_export,expansion,
+C12,2026-11-25,Arka Apparel Group,Scale,csm_support_praise,multi_brand_workspaces|warehouse_export,expansion,onboarding_slow
