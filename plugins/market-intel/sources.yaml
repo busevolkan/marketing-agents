@@ -70,7 +70,7 @@ competitors:
         kind: pricing
         status: opened
         use: Plan structure and features per plan
-        notes: On 2026-12-01 Growth 499 and Pro 1,699 USD a month, plus Enterprise. Plans differ only on ad spend and AI token limits. The page includes vendor ROAS claims; don't repeat them as fact.
+        notes: On 2026-12-01 Growth 499 and Pro 1,699 USD a month, plus Enterprise. Plans differ only on ad spend and AI token limits. The page includes vendor ROAS claims; don't repeat them as fact. The page refused an automated request (HTTP 403) on 2026-12-01, so check it by hand; do not try to get around the block.
       - url: https://segwise.ai/blog/tag/tool-comparison
         kind: comparison
         status: opened
@@ -91,7 +91,7 @@ trends:
   - name: TikTok Newsroom
     url: https://newsroom.tiktok.com
     kind: newsroom
-    status: opened (via an article page that links to the home page)
+    status: opened
     use: New ad formats, creative tools and API changes that affect TikTok tagging and reporting
     notes: No RSS feed found.
   - name: Meta Newsroom, product news
