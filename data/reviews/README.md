@@ -19,10 +19,10 @@ Eight themes, matching Cutsight's [product](../../company/product.md) strengths 
 | Creative briefs save time | Positive | 15% | Growth and Scale customers only |
 | Onboarding takes too long | Negative | 14% | Linked to messy ad naming |
 | Fatigue alerts catch tired ads early | Positive | 10% | Growth and Scale customers only |
-| Starter pricing and limits are confusing | Negative | 9% | Mostly Starter customers (about 78%) |
+| Starter pricing and limits are confusing | Negative | 9% | Starter customers only |
 | Customer success team is helpful | Positive | 8% | More common on Scale |
 | TikTok tagging accuracy dropped | Negative | 8% | Most mentions after the fictional tagging update on 15 September 2026 |
-| Static ad tagging is weaker than video | Negative | 7% | Steady across the period |
+| Static ad tagging is weaker than video | Negative | 7% | No clear trend; monthly counts are small and vary |
 
 About 70 reviews mention two themes. About 100 reviews contain only general comments and no planted theme.
 
