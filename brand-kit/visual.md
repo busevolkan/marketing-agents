@@ -16,12 +16,12 @@ Machine-readable values are in [tokens.json](tokens.json). If this file and toke
 | Sunflower | #F5C542 | The one accent: primary buttons, highlight boxes, the key chart series, the dot on the "i", accents on Forest |
 | Leaf | #5B8C5A | Second chart series, icons, large text and graphics only |
 | Fern | #3D6B3C | Links, small green text, secondary buttons |
-| Mint | #E8F0E3 | Soft panels, highlighted table rows, quiet callouts |
+| Mint | #E8F0E3 | Soft panels, highlighted table rows, quiet callouts, footers on dark backgrounds |
 | Ivory | #FAF8F2 | Page and slide background |
 | White | #FFFFFF | Cards and panels on Ivory |
 | Ink | #18241C | Body text, text on Sunflower |
 | Bark | #4A4A40 | Secondary text |
-| Stone | #686759 | Captions, labels, footers |
+| Stone | #686759 | Captions, labels, footers on light backgrounds |
 | Line | #E4E1D6 | Borders, dividers, table lines |
 
 ### Contrast rules (checked)
@@ -74,7 +74,7 @@ All three fonts are free on Google Fonts. Fallbacks: system-ui, sans-serif.
 The wordmark is "cutsight" in lowercase Space Grotesk 600 with the dot of the "i" in Sunflower. On light backgrounds the letters are Forest; on dark backgrounds they are Ivory. Keep clear space equal to the height of the "c" on all sides. There is no logo image file yet; templates use the text wordmark.
 
 ## Footer (required)
-Every report, deck, email and social image includes this line in Stone, at the smallest readable size:
+Every report, deck, email and social image includes this line at the smallest readable size, in Stone on light backgrounds and Mint on dark backgrounds:
 
 *Cutsight is a fictional company created for this portfolio. All data is synthetic or from public datasets.*
 

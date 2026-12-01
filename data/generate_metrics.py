@@ -250,6 +250,9 @@ def main() -> None:
             {"key": "seasonality", "type": "expected", "start": None, "end": None,
              "what": "July (Nordic summer) and December are slower months; weekends are lower than weekdays.",
              "expected_finding": "Seasonal dips should not be reported as anomalies."},
+            {"key": "chance_zero_trial_days", "type": "expected", "start": None, "end": None,
+             "what": "Trial volumes are low, so weekdays with 0 trials happen by chance outside the outage (for example 15 October 2026).",
+             "expected_finding": "Isolated zero-trial weekdays should not be reported as anomalies. The outage stands out because it lasted five days in a row."},
         ],
     }
     def cpc(a: date, b: date) -> float:

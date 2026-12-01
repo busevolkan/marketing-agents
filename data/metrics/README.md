@@ -31,6 +31,7 @@ The company grows over the year: customers rise from 154 to 235 and ARR a little
 - Weekends are lower than weekdays.
 - July (Nordic summer) and December are slower months.
 - A fictional industry conference on 9 to 11 September: 18k EUR of events spend and more demo requests (11 in those three days against 5 the week before).
+- Single weekdays with 0 trials. Volumes are low, so this happens by chance on 28 weekdays outside the outage (15 October is one), but never on more than two weekdays in a row.
 - Month-to-month swings in CAC (20k to 42k EUR) and win rate, caused by small deal counts.
 
 **Planted anomalies (the agent should find these):**
