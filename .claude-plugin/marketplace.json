@@ -1,0 +1,12 @@
+{
+  "name": "marketing-agents",
+  "owner": {
+    "name": "Buse Volkan"
+  },
+  "plugins": [
+    { "name": "content-engine", "source": "./plugins/content-engine", "description": "Copywriting and repurposing skills that follow one brand guide" },
+    { "name": "customer-insights", "source": "./plugins/customer-insights", "description": "Turns reviews and call transcripts into cited themes and action items" },
+    { "name": "reporting", "source": "./plugins/reporting", "description": "Weekly metrics summary, slides and action items" },
+    { "name": "market-intel", "source": "./plugins/market-intel", "description": "Competitor and trend briefs with sources" }
+  ]
+}

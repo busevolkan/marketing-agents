@@ -1,0 +1,6 @@
+{
+  "name": "reporting",
+  "description": "Weekly metrics summary, slides and action items",
+  "version": "0.1.0",
+  "author": { "name": "Buse Volkan" }
+}

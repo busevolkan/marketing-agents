@@ -1,0 +1,6 @@
+{
+  "name": "customer-insights",
+  "description": "Turns reviews and call transcripts into cited themes and action items",
+  "version": "0.1.0",
+  "author": { "name": "Buse Volkan" }
+}
