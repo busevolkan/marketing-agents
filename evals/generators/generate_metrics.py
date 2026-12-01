@@ -3,9 +3,9 @@
 The data ends at the levels described in company/metrics.md and contains planted
 events with known dates, so the reporting agent can be tested.
 
-Run:  uv run data/generate_metrics.py      (or: python3 data/generate_metrics.py)
+Run:  uv run evals/generators/generate_metrics.py      (or: python3 evals/generators/generate_metrics.py)
 
-Outputs (in data/metrics/):
+Outputs (in data/metrics/; planted_events.json in evals/answer_keys/metrics/):
   daily_funnel.csv            visitors, trials, demo requests, activations per day
   daily_marketing_spend.csv   paid spend, clicks and leads per channel per day
   monthly_revenue.csv         customers and MRR movements per month
@@ -27,7 +27,9 @@ from pathlib import Path
 SEED = 20261211
 START = date(2025, 12, 1)
 END = date(2026, 11, 30)
-OUT_DIR = Path(__file__).parent / "metrics"
+ROOT = Path(__file__).resolve().parents[2]
+OUT_DIR = ROOT / "data" / "metrics"
+KEY_DIR = ROOT / "evals" / "answer_keys" / "metrics"
 
 # Planted events (the answer key).
 SIGNUP_OUTAGE = (date(2026, 10, 20), date(2026, 10, 24))  # signup form broken: trials drop, traffic normal
@@ -90,6 +92,7 @@ def growth(d: date) -> float:
 def main() -> None:
     rng = random.Random(SEED)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    KEY_DIR.mkdir(parents=True, exist_ok=True)
 
     # 1. Daily funnel.
     funnel = []
@@ -266,7 +269,7 @@ def main() -> None:
     out["demo_requests_per_weekday_before"] = round(window_avg(weekdays_only, "demo_requests", *pre), 2)
     out["demo_requests_per_weekday_during"] = round(window_avg(weekdays_only, "demo_requests", *SIGNUP_OUTAGE), 2)
     out["what"] = "The trial form was broken: trial signups were exactly 0 on all five days while website visitors and demo requests stayed normal."
-    (OUT_DIR / "planted_events.json").write_text(json.dumps(events, indent=2) + "\n", encoding="utf-8")
+    (KEY_DIR / "planted_events.json").write_text(json.dumps(events, indent=2) + "\n", encoding="utf-8")
 
     last = revenue[-1]
     nov = by_month[last["month"]]

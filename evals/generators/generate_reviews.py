@@ -3,9 +3,9 @@
 The reviews contain planted themes with known frequencies, so the customer
 insights agent can be tested against an answer key.
 
-Run:  uv run data/generate_reviews.py      (or: python3 data/generate_reviews.py)
+Run:  uv run evals/generators/generate_reviews.py      (or: python3 evals/generators/generate_reviews.py)
 
-Outputs (in data/reviews/):
+Outputs (reviews.csv in data/reviews/, the rest in evals/answer_keys/reviews/):
   reviews.csv       the reviews the agent reads
   answer_key.csv    planted themes per review (for evals only, never for the agent)
   summary.json      counts per theme, computed from the answer key
@@ -26,7 +26,9 @@ N_REVIEWS = 400
 START = date(2026, 6, 1)
 END = date(2026, 11, 30)
 TAGGING_UPDATE = date(2026, 9, 15)  # fictional "v4 tagging" release
-OUT_DIR = Path(__file__).parent / "reviews"
+ROOT = Path(__file__).resolve().parents[2]
+OUT_DIR = ROOT / "data" / "reviews"
+KEY_DIR = ROOT / "evals" / "answer_keys" / "reviews"
 
 PLANS = {"Starter": 0.40, "Growth": 0.45, "Scale": 0.15}
 SEGMENTS = ["DTC beauty", "Fashion", "Food and drink", "Subscription apps", "Mobile games", "Home and lifestyle"]
@@ -369,12 +371,13 @@ def main() -> None:
             k["edge_case"] = "duplicate_of_" + id_map[k["edge_case"].removeprefix("duplicate_of_")]
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    KEY_DIR.mkdir(parents=True, exist_ok=True)
     cols = ["review_id", "date", "source", "plan", "segment", "reviewer_role", "language", "rating", "title", "text"]
     with open(OUT_DIR / "reviews.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
         w.writerows(sorted(rows, key=lambda r: r["review_id"]))
-    with open(OUT_DIR / "answer_key.csv", "w", newline="", encoding="utf-8") as f:
+    with open(KEY_DIR / "answer_key.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["review_id", "themes", "edge_case"])
         w.writeheader()
         w.writerows(sorted(keys, key=lambda k: k["review_id"]))
@@ -421,7 +424,7 @@ def main() -> None:
         "rating_distribution": dict(sorted(Counter(int(r["rating"]) for r in u_rows).items())),
         "plan_distribution": dict(Counter(r["plan"] for r in u_rows)),
     }
-    (OUT_DIR / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (KEY_DIR / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=2, ensure_ascii=False))
 
 

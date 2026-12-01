@@ -19,7 +19,7 @@ Claude Code skills and agents for marketing and customer teams, all running on o
 
 ## About the data
 
-All company data in this repo is fictional or comes from public datasets. No real employer or client data is used. See `data/README.md` once it exists.
+All company data in this repo is fictional or comes from public datasets. No real employer or client data is used. Each folder in `data/` has a README.
 
 ## Repo layout
 
@@ -28,9 +28,9 @@ company/       the fictional company: profile, product, customers, competitors
 brand-kit/     voice, messaging, visual tokens and templates
 plugins/       Claude Code plugins (skills and subagents), one per workflow
 agents/        Claude Agent SDK programs for scheduled runs
-data/          sample datasets and the scripts that generate them
+data/          sample datasets: the inputs agents read
 examples/      committed outputs from each workflow
-evals/         checks that each workflow does what it claims
+evals/         checks that each workflow does what it claims, with answer keys and data generators
 docs/          design notes per workflow
 ```
 

@@ -7,6 +7,7 @@ A public portfolio of marketing automation built with Claude Code: skills, subag
 - Use only fictional data or public datasets with a clear licence. Never add real employer, client or personal data.
 - Prospect lists stay at company level: no names, emails or other personal data of individuals.
 - Do not scrape sites whose terms forbid it. Prefer official APIs, RSS and licensed datasets.
+- Agents and skills must never read `evals/`: it holds the answer keys. Only eval scripts and people use it.
 
 ## Secrets
 - Never commit secrets. API keys live only in `.env` (git-ignored) locally and in GitHub Secrets for Actions.
