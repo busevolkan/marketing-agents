@@ -41,7 +41,7 @@ Machine-readable values are in [tokens.json](tokens.json). If this file and toke
 | Forest on Mint | 10.6:1 | Text in soft panels |
 | Leaf on Ivory | 3.7:1 | Large text (24px+) and graphics only |
 
-**Not allowed:** Sunflower text on Ivory or White (1.5:1), white text on Sunflower, small text in Leaf.
+**Not allowed:** Sunflower text on Ivory or White (1.5:1 on Ivory, 1.6:1 on White), white text on Sunflower, small text in Leaf.
 
 ### Chart colours
 1. **Highlight series:** Sunflower #F5C542 with a 1px Forest outline (the outline keeps it visible on light backgrounds)
@@ -77,3 +77,5 @@ The wordmark is "cutsight" in lowercase Space Grotesk 600 with the dot of the "i
 Every report, deck, email and social image includes this line in Stone, at the smallest readable size:
 
 *Cutsight is a fictional company created for this portfolio. All data is synthetic or from public datasets.*
+
+**Exception:** LinkedIn and X post text may use only the first sentence ("Cutsight is a fictional company created for this portfolio."). Social image cards must use the full line.
