@@ -1,6 +1,10 @@
 # marketing-agents
 
-Claude Code skills and agents for marketing and customer teams, all running on one fictional B2B SaaS company.
+![Fictional company](https://img.shields.io/badge/company-fictional-lightgrey)
+
+Claude Code skills and agents for marketing and customer teams, all running on one fictional B2B SaaS company: **Cutsight**, a creative analytics platform for B2C brands.
+
+> Cutsight is a fictional company created for this portfolio. All data is synthetic or from public datasets.
 
 > Work in progress. First workflows are being built now.
 
