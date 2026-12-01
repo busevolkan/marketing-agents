@@ -1,0 +1,127 @@
+# Sources for the market intelligence agent (Phase 6).
+#
+# Cutsight is fictional, but these competitors and sources are real companies and pages.
+# Every URL below was opened on 2026-12-01 and loaded (status: opened), unless marked otherwise.
+# Before the agent fetches any of them on a schedule, check the site's robots.txt and terms,
+# keep a delay between requests, and prefer RSS where a site offers it.
+#
+# kind:  pricing | product | press | blog | comparison | newsroom | news
+# use:   what the agent should look for on that page
+# notes: what we saw when we checked, so the agent can spot changes
+
+checked_on: 2026-12-01
+
+competitors:
+  - name: Motion
+    website: https://www.motionapp.com
+    why_tracked: Closest like-for-like creative analytics competitor (Meta, TikTok, YouTube, LinkedIn)
+    sources:
+      - url: https://www.motionapp.com/pricing
+        kind: pricing
+        status: opened
+        use: Plan names, prices and what each plan includes
+        notes: On 2026-12-01 the page showed Community (free, "coming soon"), Professional and Enterprise, with no public prices for paid plans. Third-party sites quote older prices; the vendor page wins.
+      - url: https://help.motionapp.com/en/articles/15484035-getting-started-with-runneth
+        kind: product
+        status: found in search results, not opened
+        use: What Runneth (Motion's AI creative strategy teammate, launched mid-2026) can do; changes signal new AI features
+        notes: Replaces motionapp.com/llm-info and motionapp.com/faq, which now redirect to runneth.com.
+
+  - name: Superads
+    website: https://www.superads.ai
+    why_tracked: Creative analytics and reporting across Meta, TikTok, LinkedIn and Google Ads, built by Superside
+    sources:
+      - url: https://www.superads.ai/pricing
+        kind: pricing
+        status: opened
+        use: Plans and prices
+        notes: On 2026-12-01 the page used the name "Superside Pro" at 499 USD a month, plus custom Enterprise pricing. Watch for a full rebrand.
+      - url: https://www.superads.ai/llm-info
+        kind: product
+        status: opened
+        use: Positioning, target customers and feature claims (vendor-written)
+        notes: Last updated 2026-05-13. Lists four target customer groups, including B2B and SaaS teams.
+
+  - name: Foreplay
+    website: https://www.foreplay.co
+    why_tracked: Ad library and research tool with its own analytics product (Lens); overlaps with Cutsight's competitor board and briefs
+    sources:
+      - url: https://foreplay.co/pricing
+        kind: pricing
+        status: opened
+        use: Plans, limits and whether pricing is tied to ad spend
+        notes: On 2026-12-01 Basic 59, Workflow 249, Agency 459 USD a month (lower on annual billing), plus Enterprise. Explicitly not priced on ad spend.
+      - url: https://www.foreplay.co/category/foreplay-ships
+        kind: product
+        status: opened
+        use: Product updates and launches
+        notes: Posts have no dates on the listing page; compare titles between runs. Latest on 2026-12-01 was "Introducing the Foreplay API".
+      - url: https://foreplay.co/comparison/superads
+        kind: comparison
+        status: opened
+        use: How Foreplay positions itself against competitors (flat pricing, no ad-spend fees)
+
+  - name: Segwise
+    website: https://www.segwise.ai
+    why_tracked: AI creative tagging, analytics and generation, strongest in mobile apps and games
+    sources:
+      - url: https://www.segwise.ai/pricing
+        kind: pricing
+        status: opened
+        use: Plan structure and features per plan
+        notes: On 2026-12-01 Growth 499 and Pro 1,699 USD a month, plus Enterprise. Plans differ only on ad spend and AI token limits. The page includes vendor ROAS claims; don't repeat them as fact.
+      - url: https://segwise.ai/blog/tag/tool-comparison
+        kind: comparison
+        status: found in search results, not opened
+        use: Segwise's comparison posts; new posts signal who they see as rivals
+        notes: Replaces the tools-and-comparisons category page, which could not be opened.
+
+  - name: Vidmob
+    website: https://www.vidmob.com
+    why_tracked: Enterprise creative data platform; shows where the top of the market is heading
+    sources:
+      - url: https://vidblog.vidmob.com/press
+        kind: press
+        status: opened
+        use: Launches, partnerships and leadership changes
+        notes: The listing shows no dates; compare titles between runs.
+
+trends:
+  - name: TikTok Newsroom
+    url: https://newsroom.tiktok.com
+    kind: newsroom
+    status: opened (via an article page that links to the home page)
+    use: New ad formats, creative tools and API changes that affect TikTok tagging and reporting
+    notes: No RSS feed found.
+  - name: Meta Newsroom, product news
+    url: https://about.fb.com/news/category/product-news/
+    kind: newsroom
+    status: newsroom opened; category link taken from the newsroom page
+    use: Ads and product announcements from Meta
+    notes: Replaces facebook.com/business/news, which did not appear in search results. No RSS feed found.
+  - name: Google Ads & Commerce blog
+    url: https://blog.google/products/ads-commerce/
+    rss: https://blog.google/products/ads-commerce/rss/
+    kind: newsroom
+    status: opened
+    use: YouTube and Google Ads changes, AI features for advertisers
+    notes: Use the RSS feed; the HTML page renders without article text.
+  - name: Search Engine Land, Meta coverage
+    url: https://searchengineland.com/library/platforms/meta
+    kind: news
+    status: opened
+    use: Independent coverage of Meta ads changes
+    notes: The listing has no dates and some items are old; check article dates before reporting.
+  - name: Social Media Today
+    url: https://www.socialmediatoday.com
+    rss: https://www.socialmediatoday.com/feeds/news/
+    kind: news
+    status: article page opened; RSS link taken from it
+    use: Platform updates across Meta, TikTok, YouTube and LinkedIn
+
+rules:
+  - Report only changes since the last snapshot, with the source URL for every item.
+  - Do not copy page text into briefs beyond short quotes; summarise in your own words.
+  - Third-party review and pricing-tracker sites can disagree with a vendor's own page; the vendor's page wins.
+  - Vendor claims (for example ROAS uplift figures) are reported as claims, never as facts.
+  - Prospect research stays at company level (see CLAUDE.md).
