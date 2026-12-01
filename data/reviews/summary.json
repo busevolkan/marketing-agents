@@ -1,6 +1,8 @@
 {
   "seed": 20261201,
-  "n_reviews": 400,
+  "n_rows_in_file": 400,
+  "n_unique_reviews": 398,
+  "note": "All counts below are on unique reviews (exact duplicates counted once).",
   "date_range": [
     "2026-06-01",
     "2026-11-30"
@@ -10,13 +12,13 @@
       "label": "Onboarding takes too long",
       "sentiment": "negative",
       "count": 56,
-      "share": 0.14
+      "share": 0.141
     },
     "element_reports_love": {
       "label": "Element reports show what works",
       "sentiment": "positive",
-      "count": 89,
-      "share": 0.223
+      "count": 88,
+      "share": 0.221
     },
     "starter_pricing_confusion": {
       "label": "Starter pricing and limits are confusing",
@@ -34,19 +36,19 @@
       "label": "Creative briefs save time",
       "sentiment": "positive",
       "count": 60,
-      "share": 0.15
+      "share": 0.151
     },
     "fatigue_alerts_useful": {
       "label": "Fatigue alerts catch tired ads early",
       "sentiment": "positive",
       "count": 40,
-      "share": 0.1
+      "share": 0.101
     },
     "static_tagging_weak": {
       "label": "Static ad tagging is weaker than video",
       "sentiment": "negative",
-      "count": 29,
-      "share": 0.072
+      "count": 28,
+      "share": 0.07
     },
     "csm_support_praise": {
       "label": "Customer success team is helpful",
@@ -57,29 +59,131 @@
   },
   "tiktok_tagging_accuracy_before_after_update": {
     "update_date": "2026-09-15",
-    "before": 3,
-    "after": 29
+    "before": 6,
+    "after": 26
   },
-  "starter_share_of_pricing_confusion": 0.778,
+  "monthly_mentions": {
+    "onboarding_slow": {
+      "2026-06": 11,
+      "2026-07": 5,
+      "2026-08": 12,
+      "2026-09": 10,
+      "2026-10": 8,
+      "2026-11": 10
+    },
+    "element_reports_love": {
+      "2026-06": 12,
+      "2026-07": 11,
+      "2026-08": 16,
+      "2026-09": 22,
+      "2026-10": 15,
+      "2026-11": 12
+    },
+    "starter_pricing_confusion": {
+      "2026-06": 8,
+      "2026-07": 9,
+      "2026-08": 2,
+      "2026-09": 7,
+      "2026-10": 6,
+      "2026-11": 4
+    },
+    "tiktok_tagging_accuracy": {
+      "2026-06": 2,
+      "2026-07": 2,
+      "2026-08": 2,
+      "2026-09": 5,
+      "2026-10": 13,
+      "2026-11": 8
+    },
+    "briefs_save_time": {
+      "2026-06": 14,
+      "2026-07": 9,
+      "2026-08": 10,
+      "2026-09": 12,
+      "2026-10": 8,
+      "2026-11": 7
+    },
+    "fatigue_alerts_useful": {
+      "2026-06": 5,
+      "2026-07": 5,
+      "2026-08": 4,
+      "2026-09": 8,
+      "2026-10": 7,
+      "2026-11": 11
+    },
+    "static_tagging_weak": {
+      "2026-06": 7,
+      "2026-07": 3,
+      "2026-08": 4,
+      "2026-09": 3,
+      "2026-10": 3,
+      "2026-11": 8
+    },
+    "csm_support_praise": {
+      "2026-06": 6,
+      "2026-07": 4,
+      "2026-08": 5,
+      "2026-09": 9,
+      "2026-10": 3,
+      "2026-11": 5
+    }
+  },
+  "plans_per_theme": {
+    "onboarding_slow": {
+      "Growth": 31,
+      "Starter": 17,
+      "Scale": 8
+    },
+    "element_reports_love": {
+      "Scale": 13,
+      "Growth": 42,
+      "Starter": 33
+    },
+    "starter_pricing_confusion": {
+      "Starter": 36
+    },
+    "tiktok_tagging_accuracy": {
+      "Growth": 29,
+      "Scale": 3
+    },
+    "briefs_save_time": {
+      "Growth": 58,
+      "Scale": 2
+    },
+    "fatigue_alerts_useful": {
+      "Growth": 34,
+      "Scale": 6
+    },
+    "static_tagging_weak": {
+      "Growth": 20,
+      "Starter": 6,
+      "Scale": 2
+    },
+    "csm_support_praise": {
+      "Growth": 20,
+      "Scale": 8,
+      "Starter": 4
+    }
+  },
   "edge_cases": {
+    "non_english": 8,
     "short_no_theme": 12,
     "switched_from_competitor": 6,
     "rating_mismatch": 3,
-    "non_english": 8,
     "duplicate": 2
   },
   "reviews_with_two_or_more_themes": 74,
   "reviews_with_no_planted_theme": 100,
   "rating_distribution": {
-    "1": 17,
-    "2": 48,
-    "3": 78,
-    "4": 135,
-    "5": 122
+    "1": 12,
+    "2": 47,
+    "3": 80,
+    "4": 140,
+    "5": 119
   },
   "plan_distribution": {
-    "Growth": 233,
-    "Starter": 118,
-    "Scale": 49
+    "Growth": 228,
+    "Scale": 48,
+    "Starter": 122
   }
 }
