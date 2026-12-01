@@ -97,7 +97,7 @@ M = [
     ("cs-escalations", "2026-10-28 15:30", "U06OMAR", "Lumo Fit (Growth) raised the same TikTok issues today. Less severe for them, TikTok is about 20% of their spend. They noticed the audio fix already helped. Turned on the confidence filter for them too.", None, None, {}),
     ("cs-escalations", "2026-11-03 09:40", "U09INES", "Weekly active was 73.1% and 74.9% for the last two weeks of October. Still low.", "engagement", None, {}),
     ("cs-escalations", "2026-11-17 09:30", "U09INES", "Good news: weekly active jumped back to 77.9% last week, right after the fast-cut fix shipped on 6 Nov. Looks like the dip was the tagging issue.", "engagement", None, {"tada": 5}),
-    ("cs-escalations", "2026-11-17 09:41", "U01MATTI", "Good. Let's write a short postmortem on the v4 tagging update. We need a TikTok test set before the next model release.", "engagement", None, {"+1": 3}),
+    ("cs-escalations", "2026-11-17 09:41", "U01MATTI", "Good. Let's write a short postmortem on the v4 tagging update, and make sure the TikTok test set Tomas started is finished before the next model release.", "engagement", None, {"+1": 3}),
 
     ("cs-escalations", "2026-11-18 16:20", "U05LENA", "Kotiin Home (Starter) is a churn risk. TikTok is now about 60% of their spend and Starter is Meta only. They'd pay 1,000 to 1,200 EUR a month for Meta plus TikTok, but Growth at 2,400 is too much for them. Moved them to monthly billing so they're not locked in. They'll probably leave after January unless we have a smaller TikTok option.", None, "kotiin", {"disappointed": 2}),
     ("cs-escalations", "2026-11-18 16:35", "U09INES", "This is the third Starter customer this quarter with the same story. Akseli, is the Starter vs Growth gap on your list?", "kotiin", None, {}),

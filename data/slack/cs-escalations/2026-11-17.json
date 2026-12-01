@@ -23,7 +23,7 @@
   {
     "type": "message",
     "user": "U01MATTI",
-    "text": "Good. Let's write a short postmortem on the v4 tagging update. We need a TikTok test set before the next model release.",
+    "text": "Good. Let's write a short postmortem on the v4 tagging update, and make sure the TikTok test set Tomas started is finished before the next model release.",
     "ts": "1794901260.000000",
     "thread_ts": "1792479600.000000",
     "parent_user_id": "U09INES",

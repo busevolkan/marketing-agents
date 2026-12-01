@@ -1,13 +1,14 @@
 # Sources for the market intelligence agent (Phase 6).
 #
 # Cutsight is fictional, but these competitors and sources are real companies and pages.
-# Every URL below was opened on 2026-12-01 and loaded (status: opened), unless marked otherwise.
+# Every URL below was opened on 2026-12-01 and loaded.
 # Before the agent fetches any of them on a schedule, check the site's robots.txt and terms,
 # keep a delay between requests, and prefer RSS where a site offers it.
 #
 # kind:  pricing | product | press | blog | comparison | newsroom | news
 # use:   what the agent should look for on that page
-# notes: what we saw when we checked, so the agent can spot changes
+# notes: what we saw when we checked, so the agent can spot changes.
+#        Prices and features of real companies change; treat them as true only on the date noted.
 
 checked_on: 2026-12-01
 
@@ -23,7 +24,7 @@ competitors:
         notes: On 2026-12-01 the page showed Community (free, "coming soon"), Professional and Enterprise, with no public prices for paid plans. Third-party sites quote older prices; the vendor page wins.
       - url: https://help.motionapp.com/en/articles/15484035-getting-started-with-runneth
         kind: product
-        status: found in search results, not opened
+        status: opened
         use: What Runneth (Motion's AI creative strategy teammate, launched mid-2026) can do; changes signal new AI features
         notes: Replaces motionapp.com/llm-info and motionapp.com/faq, which now redirect to runneth.com.
 
@@ -72,9 +73,9 @@ competitors:
         notes: On 2026-12-01 Growth 499 and Pro 1,699 USD a month, plus Enterprise. Plans differ only on ad spend and AI token limits. The page includes vendor ROAS claims; don't repeat them as fact.
       - url: https://segwise.ai/blog/tag/tool-comparison
         kind: comparison
-        status: found in search results, not opened
+        status: opened
         use: Segwise's comparison posts; new posts signal who they see as rivals
-        notes: Replaces the tools-and-comparisons category page, which could not be opened.
+        notes: Replaces the tools-and-comparisons category page, which could not be opened. On 2026-12-01 the newest post (30 Nov) compared creative fatigue detection tools, which overlaps with Cutsight's fatigue alerts.
 
   - name: Vidmob
     website: https://www.vidmob.com
@@ -96,9 +97,9 @@ trends:
   - name: Meta Newsroom, product news
     url: https://about.fb.com/news/category/product-news/
     kind: newsroom
-    status: newsroom opened; category link taken from the newsroom page
+    status: opened
     use: Ads and product announcements from Meta
-    notes: Replaces facebook.com/business/news, which did not appear in search results. No RSS feed found.
+    notes: Replaces facebook.com/business/news, which did not appear in search results. Mostly consumer app news (for example new messaging apps), so filter for ads and creative items. No RSS feed found.
   - name: Google Ads & Commerce blog
     url: https://blog.google/products/ads-commerce/
     rss: https://blog.google/products/ads-commerce/rss/
@@ -116,7 +117,7 @@ trends:
     url: https://www.socialmediatoday.com
     rss: https://www.socialmediatoday.com/feeds/news/
     kind: news
-    status: article page opened; RSS link taken from it
+    status: "opened (RSS feed checked, valid RSS 2.0, items dated up to 30 Nov 2026)"
     use: Platform updates across Meta, TikTok, YouTube and LinkedIn
 
 rules:

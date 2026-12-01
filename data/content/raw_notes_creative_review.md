@@ -11,11 +11,11 @@ written_by: Jari, typed during the meeting
 creative review, our OWN ads for once (cobbler's children etc)
 
 - context: we tell customers to look at element reports every week and we... don't. nina's words
-- ran our own LinkedIn + Meta ads through cutsight last night. 38 ads live in last 90 days
+- ran our own Meta ads through cutsight last night, 24 ads live in last 90 days. linkedin isn't supported in cutsight (yet??) so jari went through our 14 linkedin ads by hand
 - linkedin cpc is crazy right now (see #growth), so this matters more than usual
 
 what's working
-- product screen recordings w/ voiceover > static feature cards. by a lot on meta
+- product screen recordings w/ voiceover > static feature cards. by a lot on meta, and the same looks true on linkedin from jari's manual check
 - "before / after" style: messy spreadsheet of ad tags -> cutsight element report. people get it instantly
 - customer-style quotes work BUT all our customers are fictional lol -> careful, can't fake testimonials. use "what creative teams tell us" framing or real data only
 - short. 15s versions beating 30s versions on meta almost everywhere
