@@ -1,0 +1,38 @@
+[
+  {
+    "type": "message",
+    "user": "U03JARI",
+    "text": "Trials are back: 1 on Sunday, and the first ones are coming in this morning. We lost five days of trials. On the same days a week earlier we had 7 trials, and the four-week average points to about 12, so somewhere between 7 and 12 signups.",
+    "ts": "1792999800.000000",
+    "thread_ts": "1792563600.000000",
+    "parent_user_id": "U03JARI"
+  },
+  {
+    "type": "message",
+    "user": "U02NINA",
+    "text": "Let's add a daily alert if trials are zero while visitors are normal. We should have caught this on day one.",
+    "ts": "1793000700.000000",
+    "thread_ts": "1792563600.000000",
+    "parent_user_id": "U03JARI",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 4,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI",
+          "U04EVA"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U04EVA",
+    "text": "I'll set up the alert today. Also adding the trial form to our release checklist.",
+    "ts": "1793001720.000000",
+    "thread_ts": "1792563600.000000",
+    "parent_user_id": "U03JARI"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "type": "message",
+    "user": "U06OMAR",
+    "text": "Escalation from Pixel Tavern (Scale). Since the 15 Sep tagging update their TikTok tags are wrong on about a third of ads: trending sounds tagged as voiceover, fast-cut gameplay hooks tagged as character intros, missing text overlays. Ravi spot-checked 50 ads and estimates accuracy dropped from 94% in June to about 65%. They nearly changed a launch brief because of wrong tags.",
+    "ts": "1791975900.000000",
+    "thread_ts": "1791975900.000000",
+    "reply_count": 3,
+    "reply_users": [
+      "U06OMAR",
+      "U08TOMAS",
+      "U09INES"
+    ],
+    "replies": [
+      {
+        "user": "U08TOMAS",
+        "ts": "1791976800.000000"
+      },
+      {
+        "user": "U09INES",
+        "ts": "1791977460.000000"
+      },
+      {
+        "user": "U06OMAR",
+        "ts": "1791978000.000000"
+      }
+    ],
+    "reactions": [
+      {
+        "name": "rotating_light",
+        "count": 3,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U08TOMAS",
+    "text": "We've seen similar reports. Audio fix is in testing, should be live within two weeks. Fast cuts and overlays need more work, 4 to 6 weeks.",
+    "ts": "1791976800.000000",
+    "thread_ts": "1791975900.000000",
+    "parent_user_id": "U06OMAR"
+  },
+  {
+    "type": "message",
+    "user": "U09INES",
+    "text": "TikTok is 40% of their spend and they renew in March. Omar, I approve one month of credit. Please also turn on the high-confidence filter for their TikTok reports.",
+    "ts": "1791977460.000000",
+    "thread_ts": "1791975900.000000",
+    "parent_user_id": "U06OMAR",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 2,
+        "users": [
+          "U01MATTI",
+          "U02NINA"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U06OMAR",
+    "text": "Done. Tomas's team will re-tag their last month of TikTok ads this week, about 300 ads.",
+    "ts": "1791978000.000000",
+    "thread_ts": "1791975900.000000",
+    "parent_user_id": "U06OMAR"
+  }
+]

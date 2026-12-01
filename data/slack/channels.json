@@ -1,0 +1,78 @@
+[
+  {
+    "id": "C01",
+    "name": "growth",
+    "purpose": {
+      "value": "Funnel, campaigns and weekly numbers"
+    },
+    "members": [
+      "U01MATTI",
+      "U02NINA",
+      "U03JARI",
+      "U04EVA",
+      "U05LENA",
+      "U06OMAR",
+      "U07SOFIA",
+      "U08TOMAS",
+      "U09INES",
+      "U10AKSELI"
+    ]
+  },
+  {
+    "id": "C02",
+    "name": "cs-escalations",
+    "purpose": {
+      "value": "Customer issues that need attention from more than one team"
+    },
+    "members": [
+      "U01MATTI",
+      "U02NINA",
+      "U03JARI",
+      "U04EVA",
+      "U05LENA",
+      "U06OMAR",
+      "U07SOFIA",
+      "U08TOMAS",
+      "U09INES",
+      "U10AKSELI"
+    ]
+  },
+  {
+    "id": "C03",
+    "name": "product-updates",
+    "purpose": {
+      "value": "What shipped and what is coming"
+    },
+    "members": [
+      "U01MATTI",
+      "U02NINA",
+      "U03JARI",
+      "U04EVA",
+      "U05LENA",
+      "U06OMAR",
+      "U07SOFIA",
+      "U08TOMAS",
+      "U09INES",
+      "U10AKSELI"
+    ]
+  },
+  {
+    "id": "C04",
+    "name": "campaign-retros",
+    "purpose": {
+      "value": "What we learned from campaigns and events"
+    },
+    "members": [
+      "U01MATTI",
+      "U02NINA",
+      "U03JARI",
+      "U04EVA",
+      "U05LENA",
+      "U06OMAR",
+      "U07SOFIA",
+      "U08TOMAS",
+      "U09INES",
+      "U10AKSELI"
+    ]
+  }
+]

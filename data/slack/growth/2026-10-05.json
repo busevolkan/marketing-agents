@@ -1,0 +1,39 @@
+[
+  {
+    "type": "message",
+    "user": "U03JARI",
+    "text": "September numbers: 18,134 website visitors, 64 trials, 55 demo requests. Only 7 new customers, but several conference deals are still open. ARR at 5.34M EUR.",
+    "ts": "1791180300.000000",
+    "thread_ts": "1791180300.000000",
+    "reply_count": 1,
+    "reply_users": [
+      "U02NINA"
+    ],
+    "replies": [
+      {
+        "user": "U02NINA",
+        "ts": "1791180720.000000"
+      }
+    ],
+    "reactions": [
+      {
+        "name": "tada",
+        "count": 4,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI",
+          "U04EVA"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U02NINA",
+    "text": "Good top of funnel. Visitors were up from 14,555 in August, mostly because people are back from summer. Let's watch how many of those demos close in October.",
+    "ts": "1791180720.000000",
+    "thread_ts": "1791180300.000000",
+    "parent_user_id": "U03JARI"
+  }
+]

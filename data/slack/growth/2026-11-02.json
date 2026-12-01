@@ -1,0 +1,38 @@
+[
+  {
+    "type": "message",
+    "user": "U03JARI",
+    "text": "October numbers: 18,515 visitors, 56 trials (down because we lost five days to the form bug), 53 demo requests. 11 new customers, ARR 5.73M EUR.",
+    "ts": "1793603400.000000",
+    "thread_ts": "1793603400.000000",
+    "reply_count": 1,
+    "reply_users": [
+      "U01MATTI"
+    ],
+    "replies": [
+      {
+        "user": "U01MATTI",
+        "ts": "1793603880.000000"
+      }
+    ],
+    "reactions": [
+      {
+        "name": "chart_with_upwards_trend",
+        "count": 3,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U01MATTI",
+    "text": "Traffic and demos held up, so demand is fine. The trial dip is the bug, not the market. Good that the alert is in place now.",
+    "ts": "1793603880.000000",
+    "thread_ts": "1793603400.000000",
+    "parent_user_id": "U03JARI"
+  }
+]

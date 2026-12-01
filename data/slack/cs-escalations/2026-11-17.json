@@ -1,0 +1,42 @@
+[
+  {
+    "type": "message",
+    "user": "U09INES",
+    "text": "Good news: weekly active jumped back to 77.9% last week, right after the fast-cut fix shipped on 6 Nov. Looks like the dip was the tagging issue.",
+    "ts": "1794900600.000000",
+    "thread_ts": "1792479600.000000",
+    "parent_user_id": "U09INES",
+    "reactions": [
+      {
+        "name": "tada",
+        "count": 5,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI",
+          "U04EVA",
+          "U05LENA"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U01MATTI",
+    "text": "Good. Let's write a short postmortem on the v4 tagging update. We need a TikTok test set before the next model release.",
+    "ts": "1794901260.000000",
+    "thread_ts": "1792479600.000000",
+    "parent_user_id": "U09INES",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 3,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI"
+        ]
+      }
+    ]
+  }
+]

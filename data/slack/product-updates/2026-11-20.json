@@ -1,0 +1,64 @@
+[
+  {
+    "type": "message",
+    "user": "U10AKSELI",
+    "text": "Brand workspaces are confirmed for Q1: separate spaces per brand with their own users, tag sets and alerts, plus a group view. This came up in three calls with Pixel Tavern and Arka this year. Arka will be an early access customer.",
+    "ts": "1795165200.000000",
+    "thread_ts": "1795165200.000000",
+    "reply_count": 2,
+    "reply_users": [
+      "U05LENA",
+      "U06OMAR"
+    ],
+    "replies": [
+      {
+        "user": "U05LENA",
+        "ts": "1795165920.000000"
+      },
+      {
+        "user": "U06OMAR",
+        "ts": "1795166400.000000"
+      }
+    ],
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 5,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI",
+          "U04EVA",
+          "U05LENA"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U05LENA",
+    "text": "This is a big deal for multi-brand groups. Arka signed Scale for all four brands this week, partly because of this.",
+    "ts": "1795165920.000000",
+    "thread_ts": "1795165200.000000",
+    "parent_user_id": "U10AKSELI",
+    "reactions": [
+      {
+        "name": "tada",
+        "count": 3,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U06OMAR",
+    "text": "Pixel Tavern asked for the same thing in June. They mentioned they might bring another label's games onto Cutsight if we had it.",
+    "ts": "1795166400.000000",
+    "thread_ts": "1795165200.000000",
+    "parent_user_id": "U10AKSELI"
+  }
+]

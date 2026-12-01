@@ -1,0 +1,77 @@
+[
+  {
+    "type": "message",
+    "user": "U03JARI",
+    "text": "Heads up: LinkedIn cost per click jumped. It was around 6.50 to 7.20 EUR in late October, 8.80 last week and about 10 EUR yesterday. LinkedIn only brings a few leads a week, so the cost per click is the clearest signal: we're paying more for the same traffic.",
+    "ts": "1794295500.000000",
+    "thread_ts": "1794295500.000000",
+    "reply_count": 4,
+    "reply_users": [
+      "U02NINA",
+      "U03JARI"
+    ],
+    "replies": [
+      {
+        "user": "U02NINA",
+        "ts": "1794296400.000000"
+      },
+      {
+        "user": "U03JARI",
+        "ts": "1794297120.000000"
+      },
+      {
+        "user": "U02NINA",
+        "ts": "1794297900.000000"
+      },
+      {
+        "user": "U03JARI",
+        "ts": "1794899700.000000"
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 3,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U02NINA",
+    "text": "Probably bigger B2B advertisers spending their year-end budgets. Same thing happened last November. What do you suggest?",
+    "ts": "1794296400.000000",
+    "thread_ts": "1794295500.000000",
+    "parent_user_id": "U03JARI"
+  },
+  {
+    "type": "message",
+    "user": "U03JARI",
+    "text": "Keep the budget as it is but narrow the targeting on our two weakest campaigns, so we stop competing for the most expensive audiences. Google Search is steady at about 3.10 to 3.40 EUR per click, so no change there.",
+    "ts": "1794297120.000000",
+    "thread_ts": "1794295500.000000",
+    "parent_user_id": "U03JARI"
+  },
+  {
+    "type": "message",
+    "user": "U02NINA",
+    "text": "Agreed. Let's review on the 17th.",
+    "ts": "1794297900.000000",
+    "thread_ts": "1794295500.000000",
+    "parent_user_id": "U03JARI",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 2,
+        "users": [
+          "U01MATTI",
+          "U02NINA"
+        ]
+      }
+    ]
+  }
+]

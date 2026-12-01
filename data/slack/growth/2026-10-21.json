@@ -1,0 +1,84 @@
+[
+  {
+    "type": "message",
+    "user": "U03JARI",
+    "text": "Weird one: zero trial signups yesterday. Visitors look normal, 754 on Tuesday. Probably a tracking issue after the release? @Eva can you check the analytics tag?",
+    "ts": "1792563600.000000",
+    "thread_ts": "1792563600.000000",
+    "reply_count": 10,
+    "reply_users": [
+      "U01MATTI",
+      "U02NINA",
+      "U03JARI",
+      "U04EVA"
+    ],
+    "replies": [
+      {
+        "user": "U04EVA",
+        "ts": "1792565280.000000"
+      },
+      {
+        "user": "U03JARI",
+        "ts": "1792587900.000000"
+      },
+      {
+        "user": "U02NINA",
+        "ts": "1792653000.000000"
+      },
+      {
+        "user": "U04EVA",
+        "ts": "1792744320.000000"
+      },
+      {
+        "user": "U01MATTI",
+        "ts": "1792744800.000000"
+      },
+      {
+        "user": "U04EVA",
+        "ts": "1792745160.000000"
+      },
+      {
+        "user": "U04EVA",
+        "ts": "1792858500.000000"
+      },
+      {
+        "user": "U03JARI",
+        "ts": "1792999800.000000"
+      },
+      {
+        "user": "U02NINA",
+        "ts": "1793000700.000000"
+      },
+      {
+        "user": "U04EVA",
+        "ts": "1793001720.000000"
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 2,
+        "users": [
+          "U01MATTI",
+          "U02NINA"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U04EVA",
+    "text": "Analytics tag is firing fine. I can see page views and clicks on the trial button. Will dig more after lunch.",
+    "ts": "1792565280.000000",
+    "thread_ts": "1792563600.000000",
+    "parent_user_id": "U03JARI"
+  },
+  {
+    "type": "message",
+    "user": "U03JARI",
+    "text": "Still zero today. Demo form is working, we got one demo request this morning.",
+    "ts": "1792587900.000000",
+    "thread_ts": "1792563600.000000",
+    "parent_user_id": "U03JARI"
+  }
+]

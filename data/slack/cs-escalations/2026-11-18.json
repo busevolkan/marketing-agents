@@ -1,0 +1,63 @@
+[
+  {
+    "type": "message",
+    "user": "U05LENA",
+    "text": "Kotiin Home (Starter) is a churn risk. TikTok is now about 60% of their spend and Starter is Meta only. They'd pay 1,000 to 1,200 EUR a month for Meta plus TikTok, but Growth at 2,400 is too much for them. Moved them to monthly billing so they're not locked in. They'll probably leave after January unless we have a smaller TikTok option.",
+    "ts": "1795011600.000000",
+    "thread_ts": "1795011600.000000",
+    "reply_count": 3,
+    "reply_users": [
+      "U05LENA",
+      "U09INES",
+      "U10AKSELI"
+    ],
+    "replies": [
+      {
+        "user": "U09INES",
+        "ts": "1795012500.000000"
+      },
+      {
+        "user": "U10AKSELI",
+        "ts": "1795013280.000000"
+      },
+      {
+        "user": "U05LENA",
+        "ts": "1795013700.000000"
+      }
+    ],
+    "reactions": [
+      {
+        "name": "disappointed",
+        "count": 2,
+        "users": [
+          "U01MATTI",
+          "U02NINA"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U09INES",
+    "text": "This is the third Starter customer this quarter with the same story. Akseli, is the Starter vs Growth gap on your list?",
+    "ts": "1795012500.000000",
+    "thread_ts": "1795011600.000000",
+    "parent_user_id": "U05LENA"
+  },
+  {
+    "type": "message",
+    "user": "U10AKSELI",
+    "text": "It is. We're looking at a 'Starter plus TikTok' option for Q1 pricing. No promises yet, but these cases help. Lena, can you put the price range they mentioned in the CRM?",
+    "ts": "1795013280.000000",
+    "thread_ts": "1795011600.000000",
+    "parent_user_id": "U05LENA"
+  },
+  {
+    "type": "message",
+    "user": "U05LENA",
+    "text": "Done.",
+    "ts": "1795013700.000000",
+    "thread_ts": "1795011600.000000",
+    "parent_user_id": "U05LENA"
+  }
+]

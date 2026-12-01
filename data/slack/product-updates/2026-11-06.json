@@ -1,0 +1,51 @@
+[
+  {
+    "type": "message",
+    "user": "U08TOMAS",
+    "text": "Fast-cut and text overlay fixes for TikTok are live, earlier than planned. We re-checked Pixel Tavern's 50 sample ads: hook accuracy is back to 92%.",
+    "ts": "1793969100.000000",
+    "thread_ts": "1793969100.000000",
+    "reply_count": 1,
+    "reply_users": [
+      "U06OMAR"
+    ],
+    "replies": [
+      {
+        "user": "U06OMAR",
+        "ts": "1793969880.000000"
+      }
+    ],
+    "reactions": [
+      {
+        "name": "tada",
+        "count": 6,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI",
+          "U04EVA",
+          "U05LENA",
+          "U06OMAR"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U06OMAR",
+    "text": "Messaged Ravi at Pixel Tavern and Marco at Lumo Fit. Both are happy.",
+    "ts": "1793969880.000000",
+    "thread_ts": "1793969100.000000",
+    "parent_user_id": "U08TOMAS",
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U01MATTI",
+          "U02NINA"
+        ]
+      }
+    ]
+  }
+]

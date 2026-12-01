@@ -1,0 +1,18 @@
+[
+  {
+    "type": "message",
+    "user": "U04EVA",
+    "text": "Website release is live: new cookie consent banner and a refreshed pricing page. Shout if you see anything odd.",
+    "ts": "1792420800.000000",
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 2,
+        "users": [
+          "U01MATTI",
+          "U02NINA"
+        ]
+      }
+    ]
+  }
+]

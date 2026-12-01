@@ -1,0 +1,20 @@
+[
+  {
+    "type": "message",
+    "user": "U08TOMAS",
+    "text": "TikTok audio tagging fix is live. Trending sounds should no longer be tagged as voiceover. Fast-cut hook and text overlay fixes are still in progress.",
+    "ts": "1792576800.000000",
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "count": 4,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI",
+          "U04EVA"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "type": "message",
+    "user": "U04EVA",
+    "text": "Found it. The new cookie banner blocks the script that submits the trial form until consent is given, and if people close the banner without choosing, the form silently fails. Demo form uses a different script, so it was fine.",
+    "ts": "1792744320.000000",
+    "thread_ts": "1792563600.000000",
+    "parent_user_id": "U03JARI",
+    "reactions": [
+      {
+        "name": "face_palm",
+        "count": 4,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI",
+          "U04EVA"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U01MATTI",
+    "text": "Good catch Eva. How fast can we fix it?",
+    "ts": "1792744800.000000",
+    "thread_ts": "1792563600.000000",
+    "parent_user_id": "U03JARI"
+  },
+  {
+    "type": "message",
+    "user": "U04EVA",
+    "text": "Fix is ready, testing now. I want to deploy carefully since it touches consent. Aiming for tomorrow.",
+    "ts": "1792745160.000000",
+    "thread_ts": "1792563600.000000",
+    "parent_user_id": "U03JARI"
+  }
+]

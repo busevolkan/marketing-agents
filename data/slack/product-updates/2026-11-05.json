@@ -1,0 +1,38 @@
+[
+  {
+    "type": "message",
+    "user": "U10AKSELI",
+    "text": "Static tagging update is planned for early next year: offer type, price shown, layout (single product, grid, before and after). Looking for 5 customers for early access in January. Freshfold Meals has asked to join.",
+    "ts": "1793887800.000000",
+    "thread_ts": "1793887800.000000",
+    "reply_count": 1,
+    "reply_users": [
+      "U06OMAR"
+    ],
+    "replies": [
+      {
+        "user": "U06OMAR",
+        "ts": "1793888520.000000"
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 3,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U06OMAR",
+    "text": "Nordbloom sent static examples back in July too. I'll ask if they want to join.",
+    "ts": "1793888520.000000",
+    "thread_ts": "1793887800.000000",
+    "parent_user_id": "U10AKSELI"
+  }
+]

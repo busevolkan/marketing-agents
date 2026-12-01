@@ -1,0 +1,21 @@
+[
+  {
+    "type": "message",
+    "user": "U02NINA",
+    "text": "Third day with no trials. This is not tracking anymore, people are clicking but nothing is coming through. Let's treat it as a bug.",
+    "ts": "1792653000.000000",
+    "thread_ts": "1792563600.000000",
+    "parent_user_id": "U03JARI",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 3,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "type": "message",
+    "user": "U03JARI",
+    "text": "LinkedIn update: cost per click was back to about 6.90 EUR yesterday. Widening the targeting again on the two campaigns.",
+    "ts": "1794899700.000000",
+    "thread_ts": "1794295500.000000",
+    "parent_user_id": "U03JARI",
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "count": 2,
+        "users": [
+          "U01MATTI",
+          "U02NINA"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "U01MATTI",
+    "name": "matti.salo",
+    "real_name": "Matti Salo",
+    "profile": {
+      "title": "CEO",
+      "real_name": "Matti Salo"
+    },
+    "is_bot": false
+  },
+  {
+    "id": "U02NINA",
+    "name": "nina.kallio",
+    "real_name": "Nina Kallio",
+    "profile": {
+      "title": "Head of Marketing",
+      "real_name": "Nina Kallio"
+    },
+    "is_bot": false
+  },
+  {
+    "id": "U03JARI",
+    "name": "jari.makinen",
+    "real_name": "Jari Mäkinen",
+    "profile": {
+      "title": "Growth Marketing Manager",
+      "real_name": "Jari Mäkinen"
+    },
+    "is_bot": false
+  },
+  {
+    "id": "U04EVA",
+    "name": "eva.brandt",
+    "real_name": "Eva Brandt",
+    "profile": {
+      "title": "Web Developer",
+      "real_name": "Eva Brandt"
+    },
+    "is_bot": false
+  },
+  {
+    "id": "U05LENA",
+    "name": "lena.virtanen",
+    "real_name": "Lena Virtanen",
+    "profile": {
+      "title": "Account Executive",
+      "real_name": "Lena Virtanen"
+    },
+    "is_bot": false
+  },
+  {
+    "id": "U06OMAR",
+    "name": "omar.haddad",
+    "real_name": "Omar Haddad",
+    "profile": {
+      "title": "Customer Success Manager",
+      "real_name": "Omar Haddad"
+    },
+    "is_bot": false
+  },
+  {
+    "id": "U07SOFIA",
+    "name": "sofia.lindqvist",
+    "real_name": "Sofia Lindqvist",
+    "profile": {
+      "title": "Support Specialist",
+      "real_name": "Sofia Lindqvist"
+    },
+    "is_bot": false
+  },
+  {
+    "id": "U08TOMAS",
+    "name": "tomas.berg",
+    "real_name": "Tomas Berg",
+    "profile": {
+      "title": "Product Manager, Tagging",
+      "real_name": "Tomas Berg"
+    },
+    "is_bot": false
+  },
+  {
+    "id": "U09INES",
+    "name": "ines.costa",
+    "real_name": "Ines Costa",
+    "profile": {
+      "title": "Head of Customer Success",
+      "real_name": "Ines Costa"
+    },
+    "is_bot": false
+  },
+  {
+    "id": "U10AKSELI",
+    "name": "akseli.nurmi",
+    "real_name": "Akseli Nurmi",
+    "profile": {
+      "title": "Product Manager, Platform",
+      "real_name": "Akseli Nurmi"
+    },
+    "is_bot": false
+  }
+]

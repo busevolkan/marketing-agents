@@ -1,0 +1,36 @@
+[
+  {
+    "type": "message",
+    "user": "U07SOFIA",
+    "text": "Third support ticket this week about TikTok tags since the update. All Growth customers. Should I link them to the Pixel Tavern escalation?",
+    "ts": "1792051800.000000",
+    "thread_ts": "1792051800.000000",
+    "reply_count": 1,
+    "reply_users": [
+      "U08TOMAS"
+    ],
+    "replies": [
+      {
+        "user": "U08TOMAS",
+        "ts": "1792052280.000000"
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U08TOMAS",
+    "text": "Yes please, same root cause. Tag them 'v4-tiktok' so we can count them.",
+    "ts": "1792052280.000000",
+    "thread_ts": "1792051800.000000",
+    "parent_user_id": "U07SOFIA",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 1,
+        "users": [
+          "U01MATTI"
+        ]
+      }
+    ]
+  }
+]

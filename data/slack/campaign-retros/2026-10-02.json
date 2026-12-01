@@ -1,0 +1,74 @@
+[
+  {
+    "type": "message",
+    "user": "U02NINA",
+    "text": "Retro for the September conference (9 to 11 Sep). Spend was 18k EUR for the stand and travel. We had 11 demo requests during the three days, against 5 in the same three days the week before. September closed with 55 demo requests, our best month this year.",
+    "ts": "1790925300.000000",
+    "thread_ts": "1790925300.000000",
+    "reply_count": 3,
+    "reply_users": [
+      "U01MATTI",
+      "U02NINA",
+      "U05LENA"
+    ],
+    "replies": [
+      {
+        "user": "U05LENA",
+        "ts": "1790925720.000000"
+      },
+      {
+        "user": "U01MATTI",
+        "ts": "1790926260.000000"
+      },
+      {
+        "user": "U02NINA",
+        "ts": "1790926800.000000"
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 3,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U05LENA",
+    "text": "Quality was good too. Most of the conference demos were Growth-sized brands, a few Scale. Two are already in late-stage talks.",
+    "ts": "1790925720.000000",
+    "thread_ts": "1790925300.000000",
+    "parent_user_id": "U02NINA"
+  },
+  {
+    "type": "message",
+    "user": "U01MATTI",
+    "text": "Good result. Let's not judge it on September alone though. Check again in December how many of those demos closed.",
+    "ts": "1790926260.000000",
+    "thread_ts": "1790925300.000000",
+    "parent_user_id": "U02NINA",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 2,
+        "users": [
+          "U01MATTI",
+          "U02NINA"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U02NINA",
+    "text": "Agreed. I'll add a December follow-up to the retro doc.",
+    "ts": "1790926800.000000",
+    "thread_ts": "1790925300.000000",
+    "parent_user_id": "U02NINA"
+  }
+]

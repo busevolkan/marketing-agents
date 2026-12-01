@@ -1,0 +1,50 @@
+[
+  {
+    "type": "message",
+    "user": "U03JARI",
+    "text": "November close: 17,979 visitors, 69 trials, 39 demo requests. 12 new customers, no churn, ARR 6.14M EUR. Arka's Scale upgrade for four brands landed this month.",
+    "ts": "1796074200.000000",
+    "thread_ts": "1796074200.000000",
+    "reply_count": 2,
+    "reply_users": [
+      "U01MATTI",
+      "U09INES"
+    ],
+    "replies": [
+      {
+        "user": "U01MATTI",
+        "ts": "1796074860.000000"
+      },
+      {
+        "user": "U09INES",
+        "ts": "1796075520.000000"
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 2,
+        "users": [
+          "U01MATTI",
+          "U02NINA"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "message",
+    "user": "U01MATTI",
+    "text": "Good month. Fewer demo requests than October though. And zero churn won't last: Ines, can we review the at-risk accounts next week?",
+    "ts": "1796074860.000000",
+    "thread_ts": "1796074200.000000",
+    "parent_user_id": "U03JARI"
+  },
+  {
+    "type": "message",
+    "user": "U09INES",
+    "text": "Yes. The biggest risk group is Starter customers who need TikTok, like Kotiin. I'll bring the list.",
+    "ts": "1796075520.000000",
+    "thread_ts": "1796074200.000000",
+    "parent_user_id": "U03JARI"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "type": "message",
+    "user": "U04EVA",
+    "text": "Fix deployed. Tested the trial form with the banner closed, accepted and rejected. All three work.",
+    "ts": "1792858500.000000",
+    "thread_ts": "1792563600.000000",
+    "parent_user_id": "U03JARI",
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "count": 5,
+        "users": [
+          "U01MATTI",
+          "U02NINA",
+          "U03JARI",
+          "U04EVA",
+          "U05LENA"
+        ]
+      }
+    ]
+  }
+]
