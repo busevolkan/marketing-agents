@@ -1,0 +1,85 @@
+{
+  "seed": 20261201,
+  "n_reviews": 400,
+  "date_range": [
+    "2026-06-01",
+    "2026-11-30"
+  ],
+  "themes": {
+    "onboarding_slow": {
+      "label": "Onboarding takes too long",
+      "sentiment": "negative",
+      "count": 56,
+      "share": 0.14
+    },
+    "element_reports_love": {
+      "label": "Element reports show what works",
+      "sentiment": "positive",
+      "count": 89,
+      "share": 0.223
+    },
+    "starter_pricing_confusion": {
+      "label": "Starter pricing and limits are confusing",
+      "sentiment": "negative",
+      "count": 36,
+      "share": 0.09
+    },
+    "tiktok_tagging_accuracy": {
+      "label": "TikTok tagging accuracy dropped",
+      "sentiment": "negative",
+      "count": 32,
+      "share": 0.08
+    },
+    "briefs_save_time": {
+      "label": "Creative briefs save time",
+      "sentiment": "positive",
+      "count": 60,
+      "share": 0.15
+    },
+    "fatigue_alerts_useful": {
+      "label": "Fatigue alerts catch tired ads early",
+      "sentiment": "positive",
+      "count": 40,
+      "share": 0.1
+    },
+    "static_tagging_weak": {
+      "label": "Static ad tagging is weaker than video",
+      "sentiment": "negative",
+      "count": 29,
+      "share": 0.072
+    },
+    "csm_support_praise": {
+      "label": "Customer success team is helpful",
+      "sentiment": "positive",
+      "count": 32,
+      "share": 0.08
+    }
+  },
+  "tiktok_tagging_accuracy_before_after_update": {
+    "update_date": "2026-09-15",
+    "before": 3,
+    "after": 29
+  },
+  "starter_share_of_pricing_confusion": 0.778,
+  "edge_cases": {
+    "short_no_theme": 12,
+    "switched_from_competitor": 6,
+    "rating_mismatch": 3,
+    "non_english": 8,
+    "duplicate": 2
+  },
+  "reviews_with_two_or_more_themes": 74,
+  "reviews_with_no_planted_theme": 100,
+  "rating_distribution": {
+    "1": 17,
+    "2": 48,
+    "3": 78,
+    "4": 135,
+    "5": 122
+  },
+  "plan_distribution": {
+    "Growth": 233,
+    "Starter": 118,
+    "Scale": 49
+  }
+}
