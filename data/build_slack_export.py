@@ -66,7 +66,7 @@ M = [
     ("growth", "2026-10-23 11:46", "U04EVA", "Fix is ready, testing now. I want to deploy carefully since it touches consent. Aiming for tomorrow.", "zero", None, {}),
     ("growth", "2026-10-24 19:15", "U04EVA", "Fix deployed. Tested the trial form with the banner closed, accepted and rejected. All three work.", "zero", None, {"white_check_mark": 5}),
     ("growth", "2026-10-26 09:30", "U03JARI", "Trials are back: 1 on Sunday, and the first ones are coming in this morning. We lost five days of trials. On the same days a week earlier we had 7 trials, and the four-week average points to about 12, so somewhere between 7 and 12 signups.", "zero", None, {}),
-    ("growth", "2026-10-26 09:45", "U02NINA", "Let's add a daily alert if trials are zero while visitors are normal. We should have caught this on day one.", "zero", None, {"+1": 4}),
+    ("growth", "2026-10-26 09:45", "U02NINA", "Let's add an alert for three weekdays in a row with zero trials while visitors are normal. A single zero day happens by chance, but three in a row would have flagged this by the 22nd without anyone having to notice.", "zero", None, {"+1": 4}),
     ("growth", "2026-10-26 10:02", "U04EVA", "I'll set up the alert today. Also adding the trial form to our release checklist.", "zero", None, {}),
 
     ("growth", "2026-11-02 09:10", "U03JARI", "October numbers: 18,515 visitors, 56 trials (down because we lost five days to the form bug), 53 demo requests. 11 new customers, ARR 5.73M EUR.", None, "oct", {"chart_with_upwards_trend": 3}),

@@ -10,7 +10,7 @@
   {
     "type": "message",
     "user": "U02NINA",
-    "text": "Let's add a daily alert if trials are zero while visitors are normal. We should have caught this on day one.",
+    "text": "Let's add an alert for three weekdays in a row with zero trials while visitors are normal. A single zero day happens by chance, but three in a row would have flagged this by the 22nd without anyone having to notice.",
     "ts": "1793000700.000000",
     "thread_ts": "1792563600.000000",
     "parent_user_id": "U03JARI",
