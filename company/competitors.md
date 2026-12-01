@@ -17,7 +17,7 @@ These are **real companies**. Cutsight's position against them is fictional. The
 - **Versus reporting-focused tools:** Cutsight aims to go from what worked to a brief for what to make next. Competitors are adding AI strategy features too (for example Motion's Runneth), so this needs watching.
 - **Versus research-first tools:** Cutsight starts from the brand's own performance data; tools like Foreplay start from ad research and add analytics on top.
 
-Two things worth watching: Foreplay's pricing is not tied to ad spend at all, unlike Cutsight's, and Motion is adding AI agents that help with creative strategy. In Cutsight's view (not verified), the first could put pressure on Cutsight's pricing and the second on its brief feature.
+Cutsight's view: two things are worth watching. Foreplay's pricing is not tied to ad spend at all, unlike Cutsight's, and Motion is adding AI agents that help with creative strategy. The first could put pressure on Cutsight's pricing and the second on its brief feature.
 
 ## Open questions for the market intelligence agent
 - Which ad platforms Motion, Segwise and Vidmob support today

@@ -1,7 +1,7 @@
 # Sources for the market intelligence agent (Phase 6).
 #
 # Cutsight is fictional, but these competitors and sources are real companies and pages.
-# Every URL below was opened on 2026-12-01 and loaded.
+# Every URL below was opened on 2026-12-01 and loaded, unless its status says otherwise.
 # Before the agent fetches any of them on a schedule, check the site's robots.txt and terms,
 # keep a delay between requests, and prefer RSS where a site offers it.
 #
