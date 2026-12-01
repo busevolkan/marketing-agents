@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cutsight brand preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+  :root{--accent:#F5C542;--accent-text:#3D6B3C;--ink:#18241C;--graphite:#4A4A40;--slate:#686759;--mist:#E4E1D6;--paper:#FAF8F2;--white:#FFFFFF;--forest:#1E3A2B;--leaf:#5B8C5A;--fern:#3D6B3C;--mint:#E8F0E3;--sun:#F5C542}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+  main{max-width:960px;margin:0 auto;padding:48px 24px 64px}
+  h1,h2,h3{color:var(--forest);font-family:"Space Grotesk",system-ui,sans-serif;font-weight:600;line-height:1.2;margin:0 0 16px}
+  h1{font-size:40px} h2{font-size:28px;margin-top:48px} h3{font-size:20px}
+  .wordmark{font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:48px;letter-spacing:-0.5px;position:relative;display:inline-block}
+  .wordmark .i{position:relative}
+  .wordmark .i::before{content:"";position:absolute;left:50%;top:0.12em;width:0.2em;height:0.2em;margin-left:-0.1em;border-radius:50%;background:var(--sun)}
+  .dotless{color:var(--forest)}
+  .dark{background:var(--forest);color:var(--paper);padding:32px;border-radius:8px;margin-top:16px}
+  .dark .dotless{color:var(--paper)}
+  .dark .wordmark .i::before{background:var(--sun)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+  .swatch{background:var(--white);border:1px solid var(--mist);border-radius:8px;overflow:hidden}
+  .chip{height:88px}
+  .meta{padding:8px 16px 16px}
+  .meta b{display:block}
+  .meta code{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--slate)}
+  .meta p{margin:4px 0 0;font-size:13px;color:var(--graphite)}
+  .card{background:var(--white);border:1px solid var(--mist);border-radius:8px;padding:24px}
+  .btn{display:inline-block;background:var(--accent);color:var(--ink);font-weight:600;padding:8px 24px;border-radius:8px}
+  .btn.ghost{background:transparent;border:1px solid var(--mist);color:var(--ink)}
+  a{color:var(--accent-text)}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .kpi .v{font-size:40px;font-weight:600;font-variant-numeric:tabular-nums}
+  .kpi .l{color:var(--slate);font-size:13px}
+  .up{color:#3D6B3C;font-weight:600;font-size:13px}
+  .down{color:#B3261E;font-weight:600;font-size:13px}
+  table{border-collapse:collapse;width:100%}
+  th,td{border-bottom:1px solid var(--mist);padding:8px 16px;text-align:left}
+  th{color:var(--graphite);font-weight:600}
+  .bars{display:flex;flex-direction:column;gap:8px}
+  .bar{display:flex;align-items:center;gap:16px;font-size:14px}
+  .bar span:first-child{width:180px;color:var(--graphite)}
+  .bar i{display:block;height:20px;border-radius:4px;background:var(--mist)}
+  .bar i.hl{background:var(--sun);box-shadow:inset 0 0 0 1px var(--forest)}
+  footer{margin-top:64px;color:var(--slate);font-size:13px;border-top:1px solid var(--mist);padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+  <p style="color:var(--slate);font-size:13px;margin:0 0 24px">Cutsight brand kit · preview</p>
+  <div class="wordmark"><span class="dotless">cuts</span><span class="i dotless">ı</span><span class="dotless">ght</span></div>
+  <div class="dark"><div class="wordmark"><span class="dotless">cuts</span><span class="i dotless">ı</span><span class="dotless">ght</span></div></div>
+
+  <h2>Colour</h2>
+  <div class="grid">
+    <div class="swatch"><div class="chip" style="background:#1E3A2B;border-bottom:1px solid #E4E1D6"></div><div class="meta"><b>Forest</b><code>#1E3A2B</code><p>Headings, dark sections, wordmark.</p></div></div>
+    <div class="swatch"><div class="chip" style="background:#F5C542;border-bottom:1px solid #E4E1D6"></div><div class="meta"><b>Sunflower</b><code>#F5C542</code><p>The one accent: buttons, highlights, key chart series.</p></div></div>
+    <div class="swatch"><div class="chip" style="background:#5B8C5A;border-bottom:1px solid #E4E1D6"></div><div class="meta"><b>Leaf</b><code>#5B8C5A</code><p>Second chart series, icons, large text only.</p></div></div>
+    <div class="swatch"><div class="chip" style="background:#3D6B3C;border-bottom:1px solid #E4E1D6"></div><div class="meta"><b>Fern</b><code>#3D6B3C</code><p>Links and small green text.</p></div></div>
+    <div class="swatch"><div class="chip" style="background:#E8F0E3;border-bottom:1px solid #E4E1D6"></div><div class="meta"><b>Mint</b><code>#E8F0E3</code><p>Soft panels, highlighted rows.</p></div></div>
+    <div class="swatch"><div class="chip" style="background:#FAF8F2;border-bottom:1px solid #E4E1D6"></div><div class="meta"><b>Ivory</b><code>#FAF8F2</code><p>Page and slide background.</p></div></div>
+    <div class="swatch"><div class="chip" style="background:#18241C;border-bottom:1px solid #E4E1D6"></div><div class="meta"><b>Ink</b><code>#18241C</code><p>Body text, text on Sunflower.</p></div></div>
+    <div class="swatch"><div class="chip" style="background:#686759;border-bottom:1px solid #E4E1D6"></div><div class="meta"><b>Stone</b><code>#686759</code><p>Captions, labels, footers.</p></div></div>
+  </div>
+
+  <h2>Type</h2>
+  <div class="card">
+    <h1>Short hooks are winning on TikTok</h1>
+    <h3>Ads under 2 seconds to first cut had a lower CPA in November</h3>
+    <p>Body text is Inter at 16px with a 1.5 line height. It stays calm so the numbers and the Sunflower accent do the work. <a href="#">Links use Fern.</a></p>
+    <p style="margin-top:24px"><span class="btn">Create brief</span> &nbsp; <span class="btn ghost">View report</span></p>
+  </div>
+
+  <h2>Numbers and charts</h2>
+  <div class="kpis">
+    <div class="card kpi"><div class="l">Ads analysed</div><div class="v">1,284</div><div class="up">example value</div></div>
+    <div class="card kpi"><div class="l">Winning patterns</div><div class="v">7</div><div class="up">example value</div></div>
+    <div class="card kpi"><div class="l">Fatigued ads</div><div class="v">23</div><div class="down">example value</div></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>Highlight one series in Sunflower, grey out the rest</h3>
+    <div class="bars">
+      <div class="bar"><span>Face in first second</span><i class="hl" style="width:72%"></i></div>
+      <div class="bar"><span>Product first</span><i style="width:51%;background:var(--leaf)"></i></div>
+      <div class="bar"><span>Text-only hook</span><i style="width:38%"></i></div>
+      <div class="bar"><span>Logo intro</span><i style="width:22%"></i></div>
+    </div>
+    <p style="color:var(--slate);font-size:13px;margin:16px 0 0">Illustrative values only.</p>
+  </div>
+
+  <h2>Highlight box</h2>
+  <div class="card" style="background:var(--sun);border-color:var(--sun);color:var(--forest)"><b>Key finding:</b> UGC unboxing ads are fatiguing after about 9 days. Plan a refresh before day 7.</div>
+
+  <div class="card" style="background:var(--forest);border-color:var(--forest);color:var(--paper);margin-top:16px"><span style="color:var(--sun);font-weight:600">On dark:</span> Sunflower works as text and accents on Forest.</div>
+
+  <h2>Tables</h2>
+  <div class="card" style="padding:0">
+    <table>
+      <tr><th>Element</th><th>Ads</th><th>Share of spend</th></tr>
+      <tr><td>UGC unboxing</td><td>142</td><td>31%</td></tr>
+      <tr><td>Founder to camera</td><td>64</td><td>18%</td></tr>
+      <tr><td>Static offer card</td><td>203</td><td>12%</td></tr>
+    </table>
+  </div>
+
+  <footer>Cutsight is a fictional company created for this portfolio. All data is synthetic or from public datasets.</footer>
+</main>
+</body>
+</html>

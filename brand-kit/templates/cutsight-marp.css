@@ -1,0 +1,30 @@
+/* @theme cutsight */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600&display=swap');
+
+section {
+  background: #FAF8F2;
+  color: #18241C;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 26px;
+  line-height: 1.5;
+  padding: 64px 72px;
+}
+h1, h2, h3 { font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 600; color: #1E3A2B; line-height: 1.2; }
+h1 { font-size: 44px; }
+h2 { font-size: 32px; }
+strong { color: #1E3A2B; }
+a { color: #3D6B3C; }
+table { border-collapse: collapse; font-size: 24px; }
+th, td { border-bottom: 1px solid #E4E1D6; padding: 8px 16px; text-align: left; }
+th { color: #4A4A40; font-weight: 600; }
+blockquote { background: #F5C542; color: #1E3A2B; border: none; border-radius: 8px; padding: 16px 24px; }
+mark { background: #F5C542; color: #18241C; padding: 0 4px; border-radius: 4px; }
+footer { color: #686759; font-size: 13px; }
+section::after { color: #686759; font-size: 14px; }
+
+section.title { background: #1E3A2B; color: #FAF8F2; justify-content: center; }
+section.title h1 { color: #FAF8F2; font-size: 56px; border-left: 8px solid #F5C542; padding-left: 24px; }
+section.title footer, section.title::after { color: #E8F0E3; }
+
+section.kpi td strong { font-size: 48px; color: #1E3A2B; }
+section.kpi td { border: none; }
