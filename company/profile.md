@@ -14,7 +14,7 @@ Cutsight shows B2C brands which parts of their ads drive results, and what to ma
 | Headcount | 85 |
 | Funding | Seed 2022 (3M EUR), Series A 2024 (14M EUR) |
 | Customers | About 240 brands |
-| ARR | About 6.2M EUR |
+| ARR | About 6.1M EUR |
 | Business model | SaaS subscription, priced by monthly ad spend analysed |
 
 ## What it does

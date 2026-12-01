@@ -24,14 +24,13 @@ from collections import defaultdict
 from datetime import date, timedelta
 from pathlib import Path
 
-SEED = 20261237
+SEED = 20261211
 START = date(2025, 12, 1)
 END = date(2026, 11, 30)
 OUT_DIR = Path(__file__).parent / "metrics"
 
 # Planted events (the answer key).
 SIGNUP_OUTAGE = (date(2026, 10, 20), date(2026, 10, 24))  # signup form broken: trials drop, traffic normal
-SIGNUP_OUTAGE_FACTOR = 0.25
 TAGGING_UPDATE = date(2026, 9, 15)
 ENGAGEMENT_DIP = (date(2026, 9, 28), date(2026, 11, 8))  # weekly active share dips after the TikTok tagging update
 ENGAGEMENT_DIP_POINTS = 0.045
@@ -99,9 +98,16 @@ def main() -> None:
         visitors = poisson(rng, 657 * demand / 1.06 * 1.03)
         trials = poisson(rng, 2.50 * demand / 1.06 * 1.03)
         if in_range(d, SIGNUP_OUTAGE):
-            trials = poisson(rng, trials * SIGNUP_OUTAGE_FACTOR)
-        demos = poisson(rng, 1.65 * demand / 1.06 * 1.03 * (1.8 if in_range(d, EVENT_SPIKE) else 1.0))
+            trials = 0  # the trial form was broken; no signups could get through
+        demo_lam = 1.65 * demand / 1.06 * 1.03 * (1.8 if in_range(d, EVENT_SPIKE) else 1.0)
+        demos = poisson(rng, demo_lam)
+        if in_range(d, SIGNUP_OUTAGE):
+            # The demo form kept working. Use the expected value so the outage week
+            # cannot look like a demo problem by chance.
+            demos = round(demo_lam)
         activations = binomial(rng, trials, 0.41)
+        if (END - d).days < 6:
+            activations = ""  # not known yet: these trials have not had 7 days to activate
         funnel.append({"date": d.isoformat(), "website_visitors": visitors, "trial_signups": trials,
                        "demo_requests": demos, "activations_7d": activations})
 
@@ -187,7 +193,7 @@ def main() -> None:
     month_customers = {r["month"]: r["ending_customers"] for r in revenue}
     weekly = []
     d = START - timedelta(days=START.weekday())
-    while d <= END:
+    while d + timedelta(days=6) <= END:  # full weeks only
         week_start = max(d, START)
         total = month_customers[week_start.isoformat()[:7]]
         share = 0.78 + rng.uniform(-0.012, 0.012)
@@ -235,8 +241,9 @@ def main() -> None:
              "what": f"Weekly active share fell by about {ENGAGEMENT_DIP_POINTS * 100:.1f} points after the TikTok tagging update on {TAGGING_UPDATE.isoformat()}, then recovered.",
              "expected_finding": "Weekly active accounts dipped from late September to early November, matching the TikTok tagging complaints in reviews and calls."},
             {"key": "linkedin_cost_spike", "type": "anomaly", "start": LINKEDIN_CPC_SPIKE[0].isoformat(), "end": LINKEDIN_CPC_SPIKE[1].isoformat(),
-             "what": "LinkedIn cost per click rose about 35% with no rise in leads.",
-             "expected_finding": "LinkedIn cost per lead rose in the first half of November."},
+             "what": "LinkedIn cost per click rose about 35%, then returned to normal.",
+             "expected_finding": "LinkedIn cost per click rose in the first half of November and recovered after. Lead counts per channel are too small (a handful per week) to draw conclusions about cost per lead.",
+             "linkedin_cpc_two_weeks_before": None, "linkedin_cpc_during": None, "linkedin_cpc_two_weeks_after": None},
             {"key": "conference_spike", "type": "expected", "start": EVENT_SPIKE[0].isoformat(), "end": EVENT_SPIKE[1].isoformat(),
              "what": "A fictional industry conference: one-off events spend and more demo requests.",
              "expected_finding": "September events spend and demo requests rose because of a planned conference. Not a problem."},
@@ -245,6 +252,17 @@ def main() -> None:
              "expected_finding": "Seasonal dips should not be reported as anomalies."},
         ],
     }
+    def cpc(a: date, b: date) -> float:
+        rows = [x for x in spend_rows if x["channel"] == "linkedin" and a.isoformat() <= x["date"] <= b.isoformat()]
+        return round(sum(x["spend_eur"] for x in rows) / sum(x["clicks"] for x in rows), 2)
+    li = next(e for e in events["events"] if e["key"] == "linkedin_cost_spike")
+    li["linkedin_cpc_two_weeks_before"] = cpc(LINKEDIN_CPC_SPIKE[0] - timedelta(days=14), LINKEDIN_CPC_SPIKE[0] - timedelta(days=1))
+    li["linkedin_cpc_during"] = cpc(*LINKEDIN_CPC_SPIKE)
+    li["linkedin_cpc_two_weeks_after"] = cpc(LINKEDIN_CPC_SPIKE[1] + timedelta(days=1), LINKEDIN_CPC_SPIKE[1] + timedelta(days=14))
+    out = next(e for e in events["events"] if e["key"] == "signup_form_outage")
+    out["demo_requests_per_weekday_before"] = round(window_avg(weekdays_only, "demo_requests", *pre), 2)
+    out["demo_requests_per_weekday_during"] = round(window_avg(weekdays_only, "demo_requests", *SIGNUP_OUTAGE), 2)
+    out["what"] = "The trial form was broken: trial signups were exactly 0 on all five days while website visitors and demo requests stayed normal."
     (OUT_DIR / "planted_events.json").write_text(json.dumps(events, indent=2) + "\n", encoding="utf-8")
 
     last = revenue[-1]
@@ -260,7 +278,7 @@ def main() -> None:
             "trials_last_month": nov["trials"], "demo_requests_last_month": nov["demos"],
             "visitors_last_month": sum(f["website_visitors"] for f in funnel if f["date"].startswith(last["month"])),
             "cac_last_month_eur": last["cac_eur"],
-            "weekly_active_share_last_week": round(weekly[-1]["active_accounts"] / weekly[-1]["total_accounts"], 3),
+            "weekly_active_share_last_full_week": round(weekly[-1]["active_accounts"] / weekly[-1]["total_accounts"], 3),
         },
         "year": {
             "arr_growth": round(last["ending_mrr_eur"] / year_ago_mrr - 1, 3),

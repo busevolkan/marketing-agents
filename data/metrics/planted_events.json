@@ -6,12 +6,14 @@
       "type": "anomaly",
       "start": "2026-10-20",
       "end": "2026-10-24",
-      "what": "Trial signups dropped sharply while website visitors stayed normal.",
+      "what": "The trial form was broken: trial signups were exactly 0 on all five days while website visitors and demo requests stayed normal.",
       "expected_finding": "Trial signups fell during 20-24 Oct 2026 with normal traffic, which points to a signup or tracking problem rather than demand.",
-      "trial_signups_per_weekday_before": 3.2,
+      "trial_signups_per_weekday_before": 2.85,
       "trial_signups_per_weekday_during": 0.0,
-      "visitors_per_weekday_before": 699,
-      "visitors_per_weekday_during": 696
+      "visitors_per_weekday_before": 711,
+      "visitors_per_weekday_during": 704,
+      "demo_requests_per_weekday_before": 1.9,
+      "demo_requests_per_weekday_during": 2.0
     },
     {
       "key": "engagement_dip_after_tagging_update",
@@ -26,8 +28,11 @@
       "type": "anomaly",
       "start": "2026-11-02",
       "end": "2026-11-15",
-      "what": "LinkedIn cost per click rose about 35% with no rise in leads.",
-      "expected_finding": "LinkedIn cost per lead rose in the first half of November."
+      "what": "LinkedIn cost per click rose about 35%, then returned to normal.",
+      "expected_finding": "LinkedIn cost per click rose in the first half of November and recovered after. Lead counts per channel are too small (a handful per week) to draw conclusions about cost per lead.",
+      "linkedin_cpc_two_weeks_before": 6.78,
+      "linkedin_cpc_during": 8.93,
+      "linkedin_cpc_two_weeks_after": 6.74
     },
     {
       "key": "conference_spike",

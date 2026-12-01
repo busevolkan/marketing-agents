@@ -8,40 +8,40 @@
 
 | File | Grain | Columns |
 | --- | --- | --- |
-| `daily_funnel.csv` | Day | website_visitors, trial_signups, demo_requests, activations_7d |
+| `daily_funnel.csv` | Day | website_visitors, trial_signups, demo_requests, activations_7d (blank for the last 6 days: not known yet) |
 | `daily_marketing_spend.csv` | Day × channel | channel (linkedin, google_search, meta, review_sites, events), spend_eur, clicks, leads |
 | `monthly_revenue.csv` | Month | customers (start, new from trials, new from sales, churned, end), qualified_opportunities, MRR movements (new, expansion, contraction, churned), ARR, paid media, total sales and marketing cost, CAC |
-| `weekly_product.csv` | Week | total_accounts, active_accounts, briefs_created, fatigue_alerts_sent |
+| `weekly_product.csv` | Full weeks (Mon to Sun), 1 Dec 2025 to 29 Nov 2026 | total_accounts, active_accounts, briefs_created, fatigue_alerts_sent |
 | `summary.json` | | End-of-period levels and yearly figures, computed from the tables |
 | `planted_events.json` | | Answer key for the reporting eval. **The agent must never read this file.** |
 
 ## How it matches company/metrics.md
-The final month lands close to the levels in [company/metrics.md](../../company/metrics.md): about 6.1M EUR ARR, 242 customers, 69 trials, 46 demo requests, 18,000 visitors, a new-customer ACV of about 26k EUR, monthly logo churn of about 1.4% and NRR of about 108%. Single months vary around those levels, as real data does. CAC swings the most because only about 10 to 12 deals close each month: it is about 28k EUR in November and spikes to about 84k in May, when few deals closed.
+The final month lands close to the levels in [company/metrics.md](../../company/metrics.md): about 6.1M EUR ARR, 235 customers, 12 new customers, 69 trials, 18,000 visitors, no churned customers (the 12-month average is about 1.3% a month) and NRR of about 109% over the year. New-customer ACV over the year is about 28k EUR. Single months vary, as real data does: November has 39 demo requests, while September has 55.
+
+The company grows over the year: customers rise from 154 to 235 and ARR a little more than doubles, as Cutsight adds more Growth and Scale customers and existing customers expand.
 
 **Definitions worth knowing:**
 - **NRR** is calculated properly: MRR today from customers who were customers 12 months ago, divided by their MRR then. Expansion from customers who joined during the year is not counted.
-- **Leads** in `daily_marketing_spend.csv` are trial signups and demo requests attributed to a paid channel. Each day's actual trials and demos are split between paid channels and organic, so paid leads can never exceed signups. Paid channels bring about 57% of them.
+- **Leads** in `daily_marketing_spend.csv` are trial signups and demo requests attributed to a paid channel. Each day's actual trials and demos are split between paid channels and organic, so paid leads can never exceed signups. Paid channels bring about 54% of them. Per channel this is only a handful a week, too few to judge cost per lead.
 - **Briefs** come only from Growth and Scale accounts, because Starter has no briefs.
-
-The company grows over the year: customers rise from 154 to 242 and ARR a little more than doubles, as Cutsight adds more Growth and Scale customers and existing customers expand.
 
 ## Patterns built in
 
 **Expected (should not be reported as problems):**
-- Month-to-month swings in CAC and win rate caused by small deal counts, such as May's high CAC.
 - Weekends are lower than weekdays.
 - July (Nordic summer) and December are slower months.
-- A fictional industry conference on 9 to 11 September: one-off events spend and more demo requests.
+- A fictional industry conference on 9 to 11 September: 18k EUR of events spend and more demo requests (11 in those three days against 5 the week before).
+- Month-to-month swings in CAC (20k to 42k EUR) and win rate, caused by small deal counts.
 
 **Planted anomalies (the agent should find these):**
 
 | Event | Dates | What happens |
 | --- | --- | --- |
-| Signup form outage | 20 to 24 Oct 2026 | Trial signups fall to almost zero while website visitors stay normal, which points to a broken form or tracking, not lower demand. Paid leads fall with them |
-| Engagement dip after the tagging update | 28 Sep to 8 Nov 2026 | Weekly active share drops from about 78% to about 73%, then recovers. It matches the TikTok tagging complaints in `../reviews/` and `../transcripts/` |
-| LinkedIn cost spike | 2 to 15 Nov 2026 | LinkedIn cost per click rises about 35% (from about 6.5 to 8.8 EUR) with no rise in leads. Lead counts per channel are small, so cost per lead is noisy; cost per click is the reliable signal |
+| Signup form outage | 20 to 24 Oct 2026 | Trial signups are exactly 0 on all five days, while website visitors and demo requests stay normal. That points to a broken trial form or tracking, not lower demand. Paid leads fall with trials. |
+| Engagement dip after the tagging update | 28 Sep to 8 Nov 2026 | Weekly active share drops from about 78% to about 73 to 74%, then recovers. It matches the TikTok tagging complaints in `../reviews/` and `../transcripts/`. |
+| LinkedIn cost spike | 2 to 15 Nov 2026 | LinkedIn cost per click rises from about 6.8 to 8.9 EUR, then returns to about 6.7 EUR. Use cost per click: lead counts are too small to judge. |
 
-Exact before and during figures are in `planted_events.json`.
+Exact before, during and after figures are in `planted_events.json`.
 
 ## Limits
-Monthly revenue is modelled from the funnel with simple rates, not from individual customer records. Trials convert in the same month they start, with no lag. Monthly counts are small (about 12 new customers a month), so monthly rates like win rate swing a lot. The data is designed for testing trend and anomaly detection, not for testing cohort analysis.
+Monthly revenue is modelled from the funnel with simple rates, not from individual customer records. Trials convert in the same month they start, with no lag. Monthly counts are small (about 9 new customers a month on average, 12 in November), so monthly rates like win rate and CAC swing a lot. The data is designed for testing trend and anomaly detection, not for testing cohort analysis.
