@@ -19,7 +19,7 @@ Claude Code skills and agents for marketing and customer teams, all running on o
 
 ## About the data
 
-All company data in this repo is fictional or comes from public datasets. No real employer or client data is used. Each folder in `data/` has a README.
+All company data in this repo is fictional or comes from public datasets. No real employer or client data is used. See [`data/README.md`](data/README.md) for what each dataset holds.
 
 ## Repo layout
 
