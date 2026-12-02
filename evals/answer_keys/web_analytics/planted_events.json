@@ -1,0 +1,102 @@
+{
+  "note": "Answer key for the web analytics eval. The agent being evaluated must never read this file.",
+  "events": [
+    {
+      "key": "trial_form_outage",
+      "type": "anomaly",
+      "start": "2026-10-20",
+      "end": "2026-10-24",
+      "what": "Trial signups were 0 while sessions and trial button clicks stayed normal: people clicked the button but the form failed.",
+      "expected_finding": "During 20-24 Oct 2026 trial button clicks continued at a normal level but no trial signups were recorded, which points to a broken trial form rather than lower demand.",
+      "per_weekday_before": {
+        "sessions": 807.8,
+        "trial_button_clicks": 19.6,
+        "trial_signups": 2.9
+      },
+      "per_weekday_during": {
+        "sessions": 779.8,
+        "trial_button_clicks": 20.0,
+        "trial_signups": 0.0
+      }
+    },
+    {
+      "key": "linkedin_fewer_sessions",
+      "type": "anomaly",
+      "start": "2026-11-02",
+      "end": "2026-11-15",
+      "what": "LinkedIn sessions fell in line with its clicks while its cost per click was high, then recovered.",
+      "expected_finding": "LinkedIn sessions dropped in the first half of November and recovered after. Its signups are too few to judge conversion.",
+      "linkedin_sessions_two_weeks_before": 703,
+      "linkedin_sessions_during": 524,
+      "linkedin_sessions_two_weeks_after": 673
+    },
+    {
+      "key": "conference_traffic",
+      "type": "expected",
+      "start": "2026-09-09",
+      "end": "2026-09-11",
+      "what": "The extra visitors during the conference came mainly through the events and direct channels.",
+      "expected_finding": "Events and direct sessions rose on 9-11 Sep 2026 because of a planned conference. Not a problem.",
+      "events_sessions_week_before": 9,
+      "events_sessions_during": 209,
+      "direct_sessions_week_before": 454,
+      "direct_sessions_during": 622
+    },
+    {
+      "key": "mobile_pricing_drop",
+      "type": "anomaly",
+      "start": "2026-09-01",
+      "end": "2026-11-30",
+      "what": "From 1 Sep 2026, mobile sessions landing on /pricing have a lower engagement rate and trial button click rate. Desktop is unchanged.",
+      "expected_finding": "Mobile /pricing engagement and trial button clicks per session dropped from September 2026 while desktop /pricing stayed steady, which points to a mobile problem on the pricing page.",
+      "mobile_before": {
+        "sessions": 9151,
+        "engagement_rate": 0.537,
+        "trial_button_click_rate": 0.052
+      },
+      "mobile_after": {
+        "sessions": 3957,
+        "engagement_rate": 0.384,
+        "trial_button_click_rate": 0.0268
+      },
+      "desktop_before": {
+        "sessions": 13794,
+        "engagement_rate": 0.627,
+        "trial_button_click_rate": 0.0697
+      },
+      "desktop_after": {
+        "sessions": 6063,
+        "engagement_rate": 0.628,
+        "trial_button_click_rate": 0.0661
+      },
+      "mobile_monthly_range_before": {
+        "engagement_rate": [
+          0.516,
+          0.554
+        ],
+        "trial_button_click_rate": [
+          0.0421,
+          0.0663
+        ]
+      },
+      "mobile_monthly_range_after": {
+        "engagement_rate": [
+          0.378,
+          0.389
+        ],
+        "trial_button_click_rate": [
+          0.0228,
+          0.0329
+        ]
+      }
+    },
+    {
+      "key": "expected_noise",
+      "type": "expected",
+      "start": null,
+      "end": null,
+      "what": "Weekends are lower than weekdays, July and December are slower, some weekdays have 0 trials by chance, and daily counts per row are small.",
+      "expected_finding": "None of these should be reported as anomalies."
+    }
+  ]
+}
