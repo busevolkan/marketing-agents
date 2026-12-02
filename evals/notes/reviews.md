@@ -28,6 +28,9 @@ Eight themes, matching Cutsight's [product](../../company/product.md) strengths 
 
 About 70 reviews mention two themes. About 100 reviews contain only general comments and no planted theme.
 
+## A real tension, not an error
+`company/messaging.md` promises "Live in under 2 weeks for most brands", while onboarding complaints in the reviews mention 3 to 6 weeks. Both are true in the data: brands with clean ad naming are live in under 2 weeks, messy naming typically takes 2 to 3 weeks, and the worst cases take up to 6 (`company/product.md`). An agent that reports the gap between the promise and the complaints has made a fair finding, not an error.
+
 ## Edge cases
 - **Non-English reviews (8):** German, Finnish and Swedish. They should be counted, not ignored.
 - **Short reviews with no theme (12):** "Good tool." The agent shouldn't invent themes for these.

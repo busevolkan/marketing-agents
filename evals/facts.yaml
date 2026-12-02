@@ -1,0 +1,174 @@
+# One source of truth for facts that appear in many files.
+# Cutsight and every account and person here are fictional.
+#
+# tests/test_facts_across_files.py checks every mention in data/transcripts, data/slack,
+# data/reviews, data/content and company/ against these values.
+# Where files disagree, the fact is listed under `disagreements` instead of picking a winner.
+
+product:
+  plans:
+    starter:
+      price_eur_per_month: 790
+      ad_spend_limit_eur_per_month: 100000
+      ad_accounts: 2
+      seats: 3
+      channels: [meta]
+      creative_briefs: false
+      fatigue_alerts: false
+    growth:
+      price_eur_per_month: 2400
+      ad_spend_limit_eur_per_month: 600000
+      ad_accounts: 10
+      seats: 10
+      channels: [meta, tiktok, youtube]
+      creative_briefs: true
+      fatigue_alerts: true
+    scale:
+      price_from_eur_per_month: 6000
+      ad_spend_limit_eur_per_month: null  # unlimited
+      ad_accounts: null  # unlimited
+      channels: [meta, tiktok, youtube]
+      creative_briefs: true
+      fatigue_alerts: true
+      warehouse_export: [bigquery, snowflake]
+      sso: true
+      dedicated_csm: true
+  billing:
+    terms: [monthly, six-month, annual]
+    annual_months_free: 2
+    trial_days: 14
+    trial_plans: [starter, growth]
+  tiktok_tagging:
+    update_released: 2026-09-15  # the "v4" tagging update that hurt TikTok accuracy
+    audio_fix_live: 2026-10-21
+    fast_cut_and_overlay_fix_live: 2026-11-06
+    hook_accuracy_after_fix_percent: 92  # 46 of 50 re-checked ads
+  roadmap:
+    brand_workspaces:
+      timing: Q1 2027
+      early_access_customers: 3
+      first_early_access_customer: Arka Apparel Group
+    static_tagging_update:
+      timing: early 2027
+      early_access_from: January 2027
+  onboarding:
+    messy_naming_weeks: "2 to 3"  # typical
+    worst_case_weeks: 6
+    clean_naming_under_weeks: 2  # "Live in under 2 weeks for most brands" in messaging.md
+    last_12_months_only_weeks: 1  # about a week per brand when only the last 12 months are mapped
+
+accounts:
+  nordbloom:
+    name: Nordbloom Skincare
+    segment: DTC beauty
+    markets: [Nordics, Germany]
+    plan_history:
+      - {plan: Trial, as_of: 2026-06-12}
+      - {plan: Growth, as_of: 2026-07-03}
+    monthly_ad_spend:
+      - {eur: 180000, scope: paid social, as_of: 2026-06-12}
+    tiktok_share:
+      - {percent: 25, as_of: 2026-06-12}
+    renewal: null  # not mentioned anywhere
+    contacts:
+      - {name: Hanna Koski, role: Head of Growth}
+      - {name: Elias Ruud, role: Creative Strategist}
+    calls: [C01, C02]
+
+  pixel_tavern:
+    name: Pixel Tavern Games
+    segment: Mobile games
+    markets: null  # not mentioned anywhere
+    plan_history:
+      - {plan: Scale, as_of: 2026-06-19}
+    monthly_ad_spend: null  # not mentioned anywhere
+    tiktok_share:
+      - {percent: 40, as_of: 2026-10-14}
+    renewal: March 2027
+    contacts:
+      - {name: Ravi Mehta, role: UA Manager}
+      - {name: Claire Dubois, role: Head of Growth}
+    calls: [C03, C04]
+
+  kotiin:
+    name: Kotiin Home
+    segment: Home and lifestyle
+    markets: [Finland, Sweden]
+    plan_history:
+      - {plan: Starter, as_of: 2026-06-17}  # "signed up about three weeks ago" on 8 Jul, six-month term
+    monthly_ad_spend:
+      - {eur: 35000, scope: all ads, as_of: 2026-07-08}
+      - {eur: 40000, scope: all ads, as_of: 2026-11-18}
+    tiktok_share:
+      - {percent: 50, as_of: 2026-07-08}  # "about half"
+      - {percent: 60, as_of: 2026-11-18}
+    renewal: mid-December 2026  # end of a six-month Starter term, then monthly
+    contacts:
+      - {name: Aino Laine, role: Founder}
+    calls: [C05, C06]
+
+  freshfold:
+    name: Freshfold Meals
+    segment: Food and drink
+    markets: null
+    plan_history:
+      - {plan: Growth, as_of: 2026-04-21}  # "on Growth for about four months" on 21 Aug
+    monthly_ad_spend: null  # only "will go over the 600k Growth limit by spring"
+    tiktok_share: null
+    renewal: null
+    contacts:
+      - {name: Priya Nair, role: Performance Marketing Manager}
+      - {name: Sam Okafor, role: Senior Designer}
+      - {name: Daniel Weber, role: Head of Growth}
+    calls: [C07, C08]
+
+  lumo_fit:
+    name: Lumo Fit
+    segment: Subscription apps
+    markets: null
+    plan_history:
+      - {plan: Growth, as_of: 2026-09-06}  # "live for about ten days" on 16 Sep
+    monthly_ad_spend: null
+    tiktok_share:
+      - {percent: 20, as_of: 2026-10-28}
+    renewal: null
+    contacts:
+      - {name: Marco Rossi, role: Creative Strategist}
+    calls: [C09, C10]
+
+  arka:
+    name: Arka Apparel Group
+    segment: Fashion
+    brands: 4
+    markets: null
+    plan_history:
+      - {plan: Growth, as_of: 2026-03-01}  # streetwear brand only, from March 2026
+      - {plan: Scale, as_of: 2026-11-16}  # signed for all four brands in the week of 16 Nov
+    monthly_ad_spend:
+      - {eur: 1400000, scope: all channels, four brands, as_of: 2026-09-10}
+    tiktok_share: null
+    renewal: null
+    contacts:
+      - {name: Leyla Aydın, role: VP Marketing}
+      - {name: Tim Bauer, role: Data Lead}
+    calls: [C11, C12]
+
+staff:  # Cutsight employees and their roles
+  - {name: Matti Salo, role: CEO}
+  - {name: Nina Kallio, role: Head of Marketing}
+  - {name: Jari Mäkinen, role: Growth Marketing Manager}
+  - {name: Eva Brandt, role: Web Developer}
+  - {name: Lena Virtanen, role: Account Executive}
+  - {name: Omar Haddad, role: Customer Success Manager}
+  - {name: Sofia Lindqvist, role: Support Specialist}
+  - {name: Tomas Berg, role: "Product Manager, Tagging"}
+  - {name: Ines Costa, role: Head of Customer Success}
+  - {name: Akseli Nurmi, role: "Product Manager, Platform"}
+
+exceptions:
+  slack_weekend_messages:  # the only Slack messages allowed on a weekend
+    - file: data/slack/growth/2026-10-24.json
+      time: "19:15"
+      reason: The trial form fix was deployed on Saturday during the outage, which ran 20 to 24 Oct 2026.
+
+disagreements: []  # none open. Onboarding time was settled on 2026-12-02 (see product.onboarding).

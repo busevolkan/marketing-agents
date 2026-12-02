@@ -29,6 +29,6 @@
 6. Static tagging update (early 2027): offer type, price shown and layout for static and carousel ads
 
 ## Known weak spots
-- Onboarding takes 2 to 3 weeks for brands with messy ad naming
+- Onboarding takes 2 to 3 weeks for brands with messy ad naming, and up to 6 weeks in the worst cases. Brands with clean naming are live in under 2 weeks.
 - Tagging accuracy on static ads is lower than on video
 - Reporting for SMB customers on Starter is limited to Meta
