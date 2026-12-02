@@ -36,10 +36,10 @@ SIGNUP_OUTAGE = (date(2026, 10, 20), date(2026, 10, 24))  # signup form broken: 
 TAGGING_UPDATE = date(2026, 9, 15)
 ENGAGEMENT_DIP = (date(2026, 9, 28), date(2026, 11, 8))  # weekly active share dips after the TikTok tagging update
 ENGAGEMENT_DIP_POINTS = 0.045
-EVENT_SPIKE = (date(2026, 9, 9), date(2026, 9, 11))  # fictional industry conference: events spend and demos
+EVENT_SPIKE = (date(2026, 9, 9), date(2026, 9, 11))  # fictional industry conference: events spend, visitors and demos
 LINKEDIN_CPC_SPIKE = (date(2026, 11, 2), date(2026, 11, 15))  # LinkedIn costs up 35%, leads flat
 
-CHANNELS = {  # share of paid media, cost per click (EUR), lead rate per click
+CHANNELS = {  # share of paid media, reference cost per click (EUR), lead rate per click
     # A "lead" is a trial signup or demo request attributed to the channel.
     # Paid channels bring roughly 60% of trials and demos; the rest are organic.
     "linkedin": (0.36, 6.5, 0.0024),
@@ -48,6 +48,13 @@ CHANNELS = {  # share of paid media, cost per click (EUR), lead rate per click
     "review_sites": (0.10, 4.0, 0.0044),
     "events": (0.04, None, None),
 }
+
+# Realistic B2B cost per click (EUR). The random draws are made at the reference cost per
+# click above and then scaled, so the random sequence (and every other table) stays the
+# same as in earlier versions of this generator.
+CPC = {"linkedin": 6.5, "google_search": 5.0, "meta": 2.5, "review_sites": 6.0}
+PAID_SPEND_SCALE = 0.42  # share of the original paid budget that is actually spent
+CONFERENCE_VISITOR_LIFT = 1.15  # more website visitors during the conference
 
 # Monthly seasonality for B2B demand (Nordic summer and December dips).
 SEASON = {1: 1.00, 2: 1.02, 3: 1.05, 4: 1.03, 5: 1.02, 6: 0.95, 7: 0.72, 8: 0.92, 9: 1.10, 10: 1.08, 11: 1.06, 12: 0.85}
@@ -98,7 +105,7 @@ def main() -> None:
     funnel = []
     for d in days():
         demand = growth(d) * SEASON[d.month] * WEEKDAY[d.weekday()]
-        visitors = poisson(rng, 657 * demand / 1.06 * 1.03)
+        visitors = poisson(rng, 657 * demand / 1.06 * 1.03 * (CONFERENCE_VISITOR_LIFT if in_range(d, EVENT_SPIKE) else 1.0))
         trials = poisson(rng, 2.50 * demand / 1.06 * 1.03)
         if in_range(d, SIGNUP_OUTAGE):
             trials = 0  # the trial form was broken; no signups could get through
@@ -130,11 +137,13 @@ def main() -> None:
                                  "_weight": 0.6 if in_range(d, EVENT_SPIKE) else 0.0})
                 continue
             weekday_factor = 0.6 if d.weekday() >= 5 else 1.0
-            spend = per_day * share * weekday_factor * rng.uniform(0.85, 1.15)
-            day_cpc = cpc * rng.uniform(0.9, 1.1) * (1.35 if ch == "linkedin" and in_range(d, LINKEDIN_CPC_SPIKE) else 1.0)
-            clicks = poisson(rng, spend / day_cpc)
+            planned = per_day * share * weekday_factor * rng.uniform(0.85, 1.15)
+            cpc_noise = rng.uniform(0.9, 1.1) * (1.35 if ch == "linkedin" and in_range(d, LINKEDIN_CPC_SPIKE) else 1.0)
+            reference_clicks = poisson(rng, planned / (cpc * cpc_noise))
+            spend = planned * PAID_SPEND_SCALE
+            clicks = round(reference_clicks * PAID_SPEND_SCALE * cpc / CPC[ch])
             day_rows.append({"date": d.isoformat(), "channel": ch, "spend_eur": round(spend, 2), "clicks": clicks, "leads": 0,
-                             "_weight": clicks * lead_rate})
+                             "_weight": reference_clicks * lead_rate})
         signups = funnel_by_day[d.isoformat()]["trial_signups"] + funnel_by_day[d.isoformat()]["demo_requests"]
         paid_weight = sum(r["_weight"] for r in day_rows)
         organic_weight = paid_weight * (0.45 / 0.55) if paid_weight else 1.0  # about 55% of signups come from paid
@@ -248,8 +257,8 @@ def main() -> None:
              "expected_finding": "LinkedIn cost per click rose in the first half of November and recovered after. Lead counts per channel are too small (a handful per week) to draw conclusions about cost per lead.",
              "linkedin_cpc_two_weeks_before": None, "linkedin_cpc_during": None, "linkedin_cpc_two_weeks_after": None},
             {"key": "conference_spike", "type": "expected", "start": EVENT_SPIKE[0].isoformat(), "end": EVENT_SPIKE[1].isoformat(),
-             "what": "A fictional industry conference: one-off events spend and more demo requests.",
-             "expected_finding": "September events spend and demo requests rose because of a planned conference. Not a problem."},
+             "what": "A fictional industry conference: one-off events spend, more website visitors and more demo requests.",
+             "expected_finding": "September events spend, visitors and demo requests rose because of a planned conference. Not a problem."},
             {"key": "seasonality", "type": "expected", "start": None, "end": None,
              "what": "July (Nordic summer) and December are slower months; weekends are lower than weekdays.",
              "expected_finding": "Seasonal dips should not be reported as anomalies."},

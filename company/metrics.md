@@ -34,12 +34,12 @@ These are the KPIs Cutsight tracks. The reporting agent uses these definitions. 
 | Metric | Definition | November 2026 | 12-month average |
 | --- | --- | --- | --- |
 | Marketing-sourced pipeline | Qualified opportunities × ACV | About 410k EUR | About 420k EUR / month |
-| CAC | Sales and marketing cost divided by new customers | 23.7k EUR | 27.6k EUR |
-| CAC payback | Months of gross margin (about 80%) needed to recover CAC | About 14 months | About 15 months |
+| CAC | Sales and marketing cost divided by new customers | 20.1k EUR | 23.1k EUR |
+| CAC payback | Months of gross margin (about 80%) needed to recover CAC | About 12 months | About 12 months |
 | Paid spend by channel | LinkedIn, Meta, Google Search, review sites, events | See `daily_marketing_spend.csv` | |
 
 ## How the numbers fit together (November 2026)
-9 customers came from trials (69 trials, 13% converted) and 3 from sales-led deals (16 qualified opportunities, 19% won), so 12 in total. They added 25.8k EUR of new MRR. CAC of 23.7k EUR, with a 25.8k EUR ACV and about 80% gross margin, gives a payback of about 14 months.
+9 customers came from trials (69 trials, 13% converted) and 3 from sales-led deals (16 qualified opportunities, 19% won), so 12 in total. They added 25.8k EUR of new MRR. CAC of 20.1k EUR, with a 25.8k EUR ACV and about 80% gross margin, gives a payback of about 12 months.
 
 Monthly counts are small, so rates like win rate and trial to paid swing from month to month. Use the 12-month average when judging whether a month is unusual.
 

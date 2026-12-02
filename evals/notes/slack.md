@@ -27,7 +27,7 @@ The metrics show *what* happened. Slack explains *why*. The reporting agent shou
 | Trials at 0 on 20 to 24 Oct | `#growth`, 21 to 26 Oct: the new cookie banner blocked the trial form; fixed on 24 Oct | |
 | Weekly active share dip from late September | `#cs-escalations`, 20 Oct to 17 Nov: TikTok tagging update; recovered after the fix on 6 Nov; `#product-updates`, 21 Oct and 6 Nov | Calls C04 and C10 in `data/transcripts/`, and TikTok reviews in `data/reviews/` |
 | LinkedIn cost per click spike, 2 to 15 Nov | `#growth`, 10 to 17 Nov: year-end bidding by bigger advertisers; targeting narrowed on the weakest campaigns, budget unchanged | |
-| More demo requests on 9 to 11 Sep | `#campaign-retros`, 2 Oct: planned conference (expected, not a problem) | |
+| More visitors and demo requests on 9 to 11 Sep | `#campaign-retros`, 2 Oct: planned conference (expected, not a problem) | |
 
 Other threads link to the calls too: Kotiin's churn risk (`#cs-escalations`, 18 Nov) matches calls C05 and C06, static tagging early access (`#product-updates`, 5 Nov) matches C08, and brand workspaces (`#product-updates`, 20 Nov) match C03, C11 and C12.
 

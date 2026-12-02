@@ -52,7 +52,7 @@ M = [
     ("campaign-retros", "2026-10-02 10:31", "U01MATTI", "Good result. Let's not judge it on September alone though. Check again in December how many of those demos closed.", "conf", None, {"+1": 2}),
     ("campaign-retros", "2026-10-02 10:40", "U02NINA", "Agreed. I'll add a December follow-up to the retro doc.", "conf", None, {}),
 
-    ("growth", "2026-10-05 09:05", "U03JARI", "September numbers: 18,134 website visitors, 64 trials, 55 demo requests. Only 7 new customers, but several conference deals are still open. ARR at 5.34M EUR.", None, "sep", {"tada": 4}),
+    ("growth", "2026-10-05 09:05", "U03JARI", "September numbers: 18,428 website visitors, 64 trials, 55 demo requests. Only 7 new customers, but several conference deals are still open. ARR at 5.34M EUR.", None, "sep", {"tada": 4}),
     ("growth", "2026-10-05 09:12", "U02NINA", "Good top of funnel. Visitors were up from 14,555 in August, mostly because people are back from summer. Let's watch how many of those demos close in October.", "sep", None, {}),
 
     ("growth", "2026-10-19 17:40", "U04EVA", "Website release is live: new cookie consent banner and a refreshed pricing page. Shout if you see anything odd.", None, "release", {"rocket": 2}),
@@ -75,7 +75,7 @@ M = [
     # ---------------- November: growth ----------------
     ("growth", "2026-11-10 09:25", "U03JARI", "Heads up: LinkedIn cost per click jumped. It was around 6.50 to 7.20 EUR in late October, 8.80 last week and about 10 EUR yesterday. LinkedIn only brings a few leads a week, so the cost per click is the clearest signal: we're paying more for the same traffic.", None, "li", {"eyes": 3}),
     ("growth", "2026-11-10 09:40", "U02NINA", "Probably bigger B2B advertisers spending their year-end budgets. Same thing happened last November. What do you suggest?", "li", None, {}),
-    ("growth", "2026-11-10 09:52", "U03JARI", "Keep the budget as it is but narrow the targeting on our two weakest campaigns, so we stop competing for the most expensive audiences. Google Search is steady at about 3.10 to 3.40 EUR per click, so no change there.", "li", None, {}),
+    ("growth", "2026-11-10 09:52", "U03JARI", "Keep the budget as it is but narrow the targeting on our two weakest campaigns, so we stop competing for the most expensive audiences. Google Search is steady at about 5.00 to 5.40 EUR per click, so no change there.", "li", None, {}),
     ("growth", "2026-11-10 10:05", "U02NINA", "Agreed. Let's review on the 17th.", "li", None, {"+1": 2}),
     ("growth", "2026-11-17 09:15", "U03JARI", "LinkedIn update: cost per click was back to about 6.90 EUR yesterday. Widening the targeting again on the two campaigns.", "li", None, {"white_check_mark": 2}),
 
