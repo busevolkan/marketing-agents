@@ -20,7 +20,7 @@ These are the KPIs Cutsight tracks. The reporting agent uses these definitions. 
 
 | Metric | Definition | November 2026 | 12-month average |
 | --- | --- | --- | --- |
-| Website visitors | Unique visitors to the Cutsight website per month | 17,979 | 14,635 |
+| Website visitors | Unique visitors to the Cutsight website per month | 17,979 | 14,659 |
 | Trial signups | New 14-day trials per month | 69 | 56.5 |
 | Demo requests | Inbound demo requests per month | 39 | 36.5 |
 | Qualified opportunities | Demo requests that sales qualifies | 16 | 14.9 |

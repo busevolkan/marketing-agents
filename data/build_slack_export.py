@@ -65,7 +65,7 @@ M = [
     ("growth", "2026-10-23 11:40", "U01MATTI", "Good catch Eva. How fast can we fix it?", "zero", None, {}),
     ("growth", "2026-10-23 11:46", "U04EVA", "Fix is ready, testing now. I want to deploy carefully since it touches consent. Aiming for tomorrow.", "zero", None, {}),
     ("growth", "2026-10-24 19:15", "U04EVA", "Fix deployed. Tested the trial form with the banner closed, accepted and rejected. All three work.", "zero", None, {"white_check_mark": 5}),
-    ("growth", "2026-10-26 09:30", "U03JARI", "Trials are back: 1 on Sunday, and the first ones are coming in this morning. We lost five days of trials. On the same days a week earlier we had 7 trials, and the four-week average points to about 12, so somewhere between 7 and 12 signups.", "zero", None, {}),
+    ("growth", "2026-10-26 09:30", "U03JARI", "Trials are back: 1 on Sunday, and the first ones are coming in this morning. We lost five days of trials. On the same days a week earlier we had 7 trials, and the four-week average points to about 10, though the same days ranged from 3 to 18 in recent weeks.", "zero", None, {}),
     ("growth", "2026-10-26 09:45", "U02NINA", "Let's add an alert for three weekdays in a row with zero trials while visitors are normal. A single zero day happens by chance, but three in a row would have flagged this by the 22nd without anyone having to notice.", "zero", None, {"+1": 4}),
     ("growth", "2026-10-26 10:02", "U04EVA", "I'll set up the alert today. Also adding the trial form to our release checklist.", "zero", None, {}),
 
@@ -73,7 +73,7 @@ M = [
     ("growth", "2026-11-02 09:18", "U01MATTI", "Traffic and demos held up, so demand is fine. The trial dip is the bug, not the market. Good that the alert is in place now.", "oct", None, {}),
 
     # ---------------- November: growth ----------------
-    ("growth", "2026-11-10 09:25", "U03JARI", "Heads up: LinkedIn cost per click jumped. It was around 6.50 to 7.20 EUR in late October, 8.80 last week and about 10 EUR yesterday. LinkedIn only brings a few leads a week, so the cost per click is the clearest signal: we're paying more for the same traffic.", None, "li", {"eyes": 3}),
+    ("growth", "2026-11-10 09:25", "U03JARI", "Heads up: LinkedIn cost per click jumped. It was around 6.50 to 7.20 EUR in late October, about 8.80 last week and about 10 EUR yesterday. LinkedIn only brings a few leads a week, so the cost per click is the clearest signal: we're paying more for the same traffic.", None, "li", {"eyes": 3}),
     ("growth", "2026-11-10 09:40", "U02NINA", "Probably bigger B2B advertisers spending their year-end budgets. Same thing happened last November. What do you suggest?", "li", None, {}),
     ("growth", "2026-11-10 09:52", "U03JARI", "Keep the budget as it is but narrow the targeting on our two weakest campaigns, so we stop competing for the most expensive audiences. Google Search is steady at about 5.00 to 5.40 EUR per click, so no change there.", "li", None, {}),
     ("growth", "2026-11-10 10:05", "U02NINA", "Agreed. Let's review on the 17th.", "li", None, {"+1": 2}),

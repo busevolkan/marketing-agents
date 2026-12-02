@@ -1,0 +1,15 @@
+[project]
+name = "marketing-agents"
+version = "0.1.0"
+description = "Claude Code skills and agents for marketing and customer teams, built on a fictional B2B SaaS company"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

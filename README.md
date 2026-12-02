@@ -34,6 +34,14 @@ evals/         checks that each workflow does what it claims, with answer keys a
 docs/          design notes per workflow
 ```
 
+## Running the tests
+
+The tests check that the sample data is consistent and that every generator recreates the committed files. They need [uv](https://docs.astral.sh/uv/):
+
+```
+uv run pytest
+```
+
 ## Author
 
 Buse Volkan · [LinkedIn](https://www.linkedin.com/in/busevolkan)
