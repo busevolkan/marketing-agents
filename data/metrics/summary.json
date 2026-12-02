@@ -5,7 +5,7 @@
     "2026-11-30"
   ],
   "end_of_period": {
-    "arr_eur": 6140388,
+    "arr_eur": 6231588,
     "customers": 235,
     "new_customers_last_month": 12,
     "new_mrr_last_month_eur": 25754,
@@ -13,10 +13,10 @@
     "demo_requests_last_month": 39,
     "visitors_last_month": 17979,
     "cac_last_month_eur": 20087,
-    "weekly_active_share_last_full_week": 0.783
+    "weekly_active_share_last_full_week": 0.784
   },
   "year": {
-    "arr_growth": 1.326,
+    "arr_growth": 1.36,
     "new_customers": 110,
     "churned_customers": 29,
     "avg_monthly_logo_churn": 0.0132,

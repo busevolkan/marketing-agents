@@ -144,6 +144,11 @@ accounts:
     plan_history:
       - {plan: Growth, as_of: 2026-03-01}  # streetwear brand only, from March 2026
       - {plan: Scale, as_of: 2026-11-16}  # signed for all four brands in the week of 16 Nov
+    upgrade:
+      signed_week_of: 2026-11-16
+      from: {plan: Growth, eur_per_month: 2400}
+      to: {plan: Scale, eur_per_month: 10000}  # within the 9,000 to 11,000 EUR estimate in call C11
+      mrr_from_month: 2026-11  # counted in November expansion MRR in data/metrics/monthly_revenue.csv
     monthly_ad_spend:
       - {eur: 1400000, scope: all channels, four brands, as_of: 2026-09-10}
     tiktok_share: null

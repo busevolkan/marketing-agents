@@ -2,7 +2,7 @@
   {
     "type": "message",
     "user": "U09INES",
-    "text": "Something to watch: weekly active accounts dropped from 77.6% the week of 21 Sep to 73.8% the week after, and stayed around 73.5 to 74% into mid-October. Timing matches the tagging update. My guess is TikTok-heavy customers have stopped logging in because they don't trust the tags.",
+    "text": "Something to watch: weekly active accounts dropped from 77.8% the week of 21 Sep to 74.2% the week after, and stayed around 73.3 to 74% into mid-October. Timing matches the tagging update. My guess is TikTok-heavy customers have stopped logging in because they don't trust the tags.",
     "ts": "1792479600.000000",
     "thread_ts": "1792479600.000000",
     "reply_count": 4,
@@ -34,10 +34,10 @@
         "name": "eyes",
         "count": 4,
         "users": [
-          "U01MATTI",
           "U02NINA",
           "U03JARI",
-          "U04EVA"
+          "U05LENA",
+          "U10AKSELI"
         ]
       }
     ]

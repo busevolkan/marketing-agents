@@ -2,7 +2,7 @@
 
 > Cutsight is a fictional company created for this portfolio. All data is synthetic or from public datasets. All people and companies in these files are fictional.
 
-October and November 2026 of Cutsight's internal Slack, in the same layout as a real Slack export. Built by [`../build_slack_export.py`](../build_slack_export.py).
+Cutsight's internal Slack from 2 October to 1 December 2026, in the same layout as a real Slack export.
 
 ```
 users.json            10 employees

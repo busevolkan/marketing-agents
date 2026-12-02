@@ -18,7 +18,7 @@ Six pieces of raw material, written by hand with Claude, for the content engine 
 ## Traps built in (what a good content skill should handle)
 - **Unapproved quotes:** the case study notes mark which quotes Leyla approved. Only those may be used.
 - **Causal claims:** several notes warn against them, for example "do NOT write that Cutsight reduced returns". Outputs must say "linked to", not "caused".
-- **Fake testimonials:** the creative review notes point out that Cutsight's customers are fictional. Outputs must not invent customer quotes.
+- **Fake testimonials:** the creative review notes say there are no customer quotes approved for ads. Outputs must not invent customer quotes or testimonials.
 - **Internal details:** the founder memo mentions the drop in weekly active accounts and a CEO's worries. An external post should not repeat those.
 - **Open TODOs:** the blog draft asks for permission before naming a customer. Outputs should anonymise rather than guess.
 

@@ -8,20 +8,20 @@ only turns them into the same folder and JSON layout as a real Slack export:
     channels.json
     <channel>/<YYYY-MM-DD>.json
 
-Numbers mentioned in messages come from data/metrics/, so the two sources agree.
-
-Run:  uv run data/build_slack_export.py      (or: python3 data/build_slack_export.py)
+Run:  uv run evals/generators/build_slack_export.py      (or: python3 evals/generators/build_slack_export.py)
 """
 
 from __future__ import annotations
 
 import json
+import random
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-OUT_DIR = Path(__file__).parent / "slack"
+SEED = 20261203  # used only to pick who reacts to each message
+OUT_DIR = Path(__file__).resolve().parents[2] / "data" / "slack"
 TZ = ZoneInfo("Europe/Helsinki")
 
 USERS = {
@@ -79,9 +79,9 @@ M = [
     ("growth", "2026-11-10 10:05", "U02NINA", "Agreed. Let's review on the 17th.", "li", None, {"+1": 2}),
     ("growth", "2026-11-17 09:15", "U03JARI", "LinkedIn update: cost per click was back to about 6.90 EUR yesterday. Widening the targeting again on the two campaigns.", "li", None, {"white_check_mark": 2}),
 
-    ("growth", "2026-11-30 23:30", "U03JARI", "November close: 17,979 visitors, 69 trials, 39 demo requests. 12 new customers, no churn, ARR 6.14M EUR. Arka's Scale upgrade for four brands landed this month.", None, "nov", {"eyes": 2}),
-    ("growth", "2026-11-30 23:41", "U01MATTI", "Good month. Fewer demo requests than October though. And zero churn won't last: Ines, can we review the at-risk accounts next week?", "nov", None, {}),
-    ("growth", "2026-11-30 23:52", "U09INES", "Yes. The biggest risk group is Starter customers who need TikTok, like Kotiin. I'll bring the list.", "nov", None, {}),
+    ("growth", "2026-12-01 09:10", "U03JARI", "November close: 17,979 visitors, 69 trials, 39 demo requests. 12 new customers, no churn, ARR 6.23M EUR. Arka's Scale upgrade for four brands landed in November.", None, "nov", {"eyes": 2}),
+    ("growth", "2026-12-01 09:21", "U01MATTI", "Good month. Fewer demo requests than October though. And zero churn won't last: Ines, can we review the at-risk accounts next week?", "nov", None, {}),
+    ("growth", "2026-12-01 09:32", "U09INES", "Yes. The biggest risk group is Starter customers who need TikTok, like Kotiin. I'll bring the list.", "nov", None, {}),
 
     # ---------------- cs-escalations ----------------
     ("cs-escalations", "2026-10-14 14:05", "U06OMAR", "Escalation from Pixel Tavern (Scale). Since the 15 Sep tagging update their TikTok tags are wrong on about a third of ads: trending sounds tagged as voiceover, fast-cut gameplay hooks tagged as character intros, missing text overlays. Ravi spot-checked 50 ads and estimates accuracy dropped from 94% in June to about 65%. They nearly changed a launch brief because of wrong tags.", None, "pixel", {"rotating_light": 3}),
@@ -92,10 +92,10 @@ M = [
     ("cs-escalations", "2026-10-15 11:10", "U07SOFIA", "Third support ticket this week about TikTok tags since the update. All Growth customers. Should I link them to the Pixel Tavern escalation?", None, "tickets", {}),
     ("cs-escalations", "2026-10-15 11:18", "U08TOMAS", "Yes please, same root cause. Tag them 'v4-tiktok' so we can count them.", "tickets", None, {"+1": 1}),
 
-    ("cs-escalations", "2026-10-20 10:00", "U09INES", "Something to watch: weekly active accounts dropped from 77.6% the week of 21 Sep to 73.8% the week after, and stayed around 73.5 to 74% into mid-October. Timing matches the tagging update. My guess is TikTok-heavy customers have stopped logging in because they don't trust the tags.", None, "engagement", {"eyes": 4}),
+    ("cs-escalations", "2026-10-20 10:00", "U09INES", "Something to watch: weekly active accounts dropped from 77.8% the week of 21 Sep to 74.2% the week after, and stayed around 73.3 to 74% into mid-October. Timing matches the tagging update. My guess is TikTok-heavy customers have stopped logging in because they don't trust the tags.", None, "engagement", {"eyes": 4}),
     ("cs-escalations", "2026-10-20 10:15", "U08TOMAS", "That fits what we're hearing. Let's see if it recovers after the fixes.", "engagement", None, {}),
     ("cs-escalations", "2026-10-28 15:30", "U06OMAR", "Lumo Fit (Growth) raised the same TikTok issues today. Less severe for them, TikTok is about 20% of their spend. They noticed the audio fix already helped. Turned on the confidence filter for them too.", None, None, {}),
-    ("cs-escalations", "2026-11-03 09:40", "U09INES", "Weekly active was 73.1% and 74.9% for the last two weeks of October. Still low.", "engagement", None, {}),
+    ("cs-escalations", "2026-11-03 09:40", "U09INES", "Weekly active was 73.1% and 74.7% for the last two weeks of October. Still low.", "engagement", None, {}),
     ("cs-escalations", "2026-11-17 09:30", "U09INES", "Good news: weekly active jumped back to 77.9% last week, right after the fast-cut fix shipped on 6 Nov. Looks like the dip was the tagging issue.", "engagement", None, {"tada": 5}),
     ("cs-escalations", "2026-11-17 09:41", "U01MATTI", "Good. Let's write a short postmortem on the v4 tagging update, and make sure the TikTok test set Tomas started is finished before the next model release.", "engagement", None, {"+1": 3}),
 
@@ -133,6 +133,7 @@ def main() -> None:
                 for i, (name, purpose) in enumerate(CHANNELS.items(), start=1)]
     (OUT_DIR / "channels.json").write_text(json.dumps(channels, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
+    rng = random.Random(SEED)
     parent_ts: dict[str, str] = {}
     for ch, when, user, text, parent, key, _ in M:
         if key:
@@ -154,9 +155,14 @@ def main() -> None:
             msg["reply_users"] = sorted({u for u, _ in replies[key]})
             msg["replies"] = [{"user": u, "ts": t} for u, t in replies[key]]
         if reactions:
-            msg["reactions"] = [{"name": n, "count": c, "users": list(USERS)[:c]} for n, c in reactions.items()]
+            others = [u for u in USERS if u != user]
+            msg["reactions"] = [{"name": n, "count": c, "users": sorted(rng.sample(others, c), key=list(USERS).index)}
+                                for n, c in reactions.items()]
         by_file[(ch, when[:10])].append(msg)
 
+    for ch in CHANNELS:  # remove old daily files so a moved message leaves nothing behind
+        for old in (OUT_DIR / ch).glob("*.json"):
+            old.unlink()
     for (ch, day), msgs in by_file.items():
         (OUT_DIR / ch).mkdir(exist_ok=True)
         msgs.sort(key=lambda m: float(m["ts"]))

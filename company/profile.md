@@ -3,7 +3,7 @@
 > Cutsight is a fictional company created for this portfolio. All data is synthetic or from public datasets.
 
 ## In one sentence
-Cutsight shows B2C brands which parts of their ads drive results, and what to make next.
+Cutsight shows B2C brands which parts of their ads are linked to results, and what to make next.
 
 ## Basics
 
@@ -14,7 +14,7 @@ Cutsight shows B2C brands which parts of their ads drive results, and what to ma
 | Headcount | 85 |
 | Funding | Seed 2022 (3M EUR), Series A 2024 (14M EUR) |
 | Customers | 235 brands |
-| ARR | About 6.1M EUR |
+| ARR | About 6.2M EUR |
 | Business model | SaaS subscription, priced by monthly ad spend analysed |
 
 ## What it does

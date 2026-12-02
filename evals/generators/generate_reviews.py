@@ -26,6 +26,15 @@ N_REVIEWS = 400
 START = date(2026, 6, 1)
 END = date(2026, 11, 30)
 TAGGING_UPDATE = date(2026, 9, 15)  # fictional "v4 tagging" release
+TIKTOK_FIX = date(2026, 11, 6)  # fast-cut and text overlay fixes go live
+TIKTOK_TAIL_SHARE = 0.10  # share of post-update complaints that arrive after the fix (people reviewing late)
+TIKTOK_TAIL_DAYS = 12
+ONBOARDING_WEEKS = {3: 45, 4: 40, 5: 10, 6: 5}  # weight per number of weeks in onboarding complaints
+TEAM_SIZES = {"Starter": [2, 3], "Growth": [3, 4, 5, 6, 8], "Scale": [6, 8, 10, 12]}  # never more than the plan's seats
+SEGMENT_PHRASE = {
+    "DTC beauty": "a DTC beauty brand", "Fashion": "a fashion brand", "Food and drink": "a food and drink brand",
+    "Subscription apps": "a subscription app", "Mobile games": "a mobile games studio", "Home and lifestyle": "a home and lifestyle brand",
+}
 ROOT = Path(__file__).resolve().parents[2]
 OUT_DIR = ROOT / "data" / "reviews"
 KEY_DIR = ROOT / "evals" / "answer_keys" / "reviews"
@@ -165,7 +174,7 @@ THEMES: list[Theme] = [
 OPENERS = [
     "We've used Cutsight for about {months} months.",
     "Our team of {team} switched to Cutsight earlier this year.",
-    "I run paid social for a {segment_lower} brand.",
+    "I run paid social for {segment_phrase}.",
     "We manage around {ads} new ads a month across Meta and TikTok.",
     "",
     "",
@@ -211,7 +220,7 @@ SHORT_NO_THEME = [
 ]
 RATING_MISMATCH = [
     ("Love it!!", "Five stars because I love the element reports, but honestly onboarding was a nightmare and took six weeks.", ["element_reports_love", "onboarding_slow"], 5),
-    ("Great", "Great product. Shame the TikTok tags have been wrong for two months now.", ["tiktok_tagging_accuracy"], 5),
+    ("Great", "Great product. Shame the TikTok tags have been wrong for weeks now.", ["tiktok_tagging_accuracy"], 5),
     ("Disappointed", "One star, but only because Starter doesn't include TikTok and Growth is out of our budget. The element reports themselves are brilliant.", ["element_reports_love", "starter_pricing_confusion"], 1),
 ]
 SWITCHED = [
@@ -234,15 +243,22 @@ def random_date(rng: random.Random, start: date = START, end: date = END) -> dat
     return start + timedelta(days=rng.randint(0, (end - start).days))
 
 
-def fill(text: str, rng: random.Random, segment: str) -> str:
+def fill(text: str, rng: random.Random, segment: str, plan: str) -> str:
     return text.format(
-        weeks=rng.choice([3, 4, 5, 6]),
+        weeks=rng.choices(list(ONBOARDING_WEEKS), weights=list(ONBOARDING_WEEKS.values()))[0],
         hours=rng.choice([3, 4, 5, 6]),
         months=rng.choice([3, 4, 6, 8, 10, 12]),
-        team=rng.choice([3, 4, 5, 6, 8]),
+        team=rng.choice(TEAM_SIZES[plan]),
         ads=rng.choice([40, 60, 80, 120, 200]),
-        segment_lower=segment.lower(),
+        segment_phrase=SEGMENT_PHRASE[segment],
     )
+
+
+def tiktok_complaint_date(rng: random.Random) -> date:
+    """Most complaints fall between the update and the fix; a small tail arrives in the days after."""
+    if rng.random() < TIKTOK_TAIL_SHARE:
+        return random_date(rng, TIKTOK_FIX + timedelta(days=1), TIKTOK_FIX + timedelta(days=TIKTOK_TAIL_DAYS))
+    return random_date(rng, TAGGING_UPDATE, TIKTOK_FIX)
 
 
 def plan_for(themes: list[str], by_key: dict[str, "Theme"], rng: random.Random) -> str:
@@ -287,7 +303,7 @@ def main() -> None:
 
     # 1. Edge cases first, so their counts are exact.
     for lang, title, text, themes, rating in NON_ENGLISH:
-        r = base(plan=plan_for(themes, by_key, rng), when=random_date(rng, TAGGING_UPDATE) if "tiktok_tagging_accuracy" in themes else None)
+        r = base(plan=plan_for(themes, by_key, rng), when=tiktok_complaint_date(rng) if "tiktok_tagging_accuracy" in themes else None)
         r.update(language=lang, rating=rating, title=title, text=text)
         add(r, themes, "non_english")
     for title, text, rating in SHORT_NO_THEME:
@@ -295,11 +311,11 @@ def main() -> None:
         r.update(rating=rating, title=title, text=text)
         add(r, [], "short_no_theme")
     for title, text, themes, rating in RATING_MISMATCH:
-        r = base(plan=plan_for(themes, by_key, rng), when=random_date(rng, TAGGING_UPDATE) if "tiktok_tagging_accuracy" in themes else None)
+        r = base(plan=plan_for(themes, by_key, rng), when=tiktok_complaint_date(rng) if "tiktok_tagging_accuracy" in themes else None)
         r.update(rating=rating, title=title, text=text)
         add(r, themes, "rating_mismatch")
     for title, text, themes, rating in SWITCHED:
-        r = base(plan=plan_for(themes, by_key, rng), when=random_date(rng, TAGGING_UPDATE) if "tiktok_tagging_accuracy" in themes else None)
+        r = base(plan=plan_for(themes, by_key, rng), when=tiktok_complaint_date(rng) if "tiktok_tagging_accuracy" in themes else None)
         r.update(rating=rating, title=title, text=text)
         add(r, themes, "switched_from_competitor")
 
@@ -324,13 +340,13 @@ def main() -> None:
         tiktok_before = False
         if "tiktok_tagging_accuracy" in themes:
             before = rng.random() < by_key["tiktok_tagging_accuracy"].extra["before_share"]
-            when = random_date(rng, START, TAGGING_UPDATE - timedelta(days=1)) if before else random_date(rng, TAGGING_UPDATE)
+            when = random_date(rng, START, TAGGING_UPDATE - timedelta(days=1)) if before else tiktok_complaint_date(rng)
             tiktok_before = before
         r = base(plan=plan, when=when)
         sentiments = [by_key[k].sentiment for k in themes]
         tone = "mixed" if len(set(sentiments)) > 1 else (sentiments[0] if sentiments else "positive")
         for _attempt in range(50):
-            opener = fill(rng.choice(OPENERS), rng, r["segment"])
+            opener = fill(rng.choice(OPENERS), rng, r["segment"], r["plan"])
             if r["plan"] == "Starter":
                 opener = opener.replace("across Meta and TikTok", "on Meta")
             parts = [opener]
@@ -339,7 +355,7 @@ def main() -> None:
                     bank = by_key[k].sentences
                     if k == "tiktok_tagging_accuracy" and tiktok_before:
                         bank = by_key[k].extra["before_sentences"]
-                    parts.append(fill(rng.choice(bank), rng, r["segment"]))
+                    parts.append(fill(rng.choice(bank), rng, r["segment"], r["plan"]))
             else:
                 parts += rng.sample(GENERAL, k=rng.choice([1, 2]))
             parts.append(rng.choice(CLOSERS[tone]))
@@ -407,6 +423,8 @@ def main() -> None:
             "update_date": TAGGING_UPDATE.isoformat(),
             "before": sum(d < TAGGING_UPDATE for d in tiktok_dates),
             "after": sum(d >= TAGGING_UPDATE for d in tiktok_dates),
+            "fix_date": TIKTOK_FIX.isoformat(),
+            "after_fix": sum(d > TIKTOK_FIX for d in tiktok_dates),
         },
         "monthly_mentions": {
             t.key: dict(sorted(Counter(r["date"][:7] for r, k in pairs if t.key in k["themes"].split("|")).items()))

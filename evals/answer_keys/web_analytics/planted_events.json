@@ -9,13 +9,13 @@
       "what": "Trial signups were 0 while sessions and trial button clicks stayed normal: people clicked the button but the form failed.",
       "expected_finding": "During 20-24 Oct 2026 trial button clicks continued at a normal level but no trial signups were recorded, which points to a broken trial form rather than lower demand.",
       "per_weekday_before": {
-        "sessions": 807.8,
-        "trial_button_clicks": 19.6,
+        "sessions": 813.4,
+        "trial_button_clicks": 20.2,
         "trial_signups": 2.9
       },
       "per_weekday_during": {
-        "sessions": 779.8,
-        "trial_button_clicks": 20.0,
+        "sessions": 817.2,
+        "trial_button_clicks": 20.8,
         "trial_signups": 0.0
       }
     },
@@ -26,21 +26,23 @@
       "end": "2026-11-15",
       "what": "LinkedIn sessions fell in line with its clicks while its cost per click was high, then recovered.",
       "expected_finding": "LinkedIn sessions dropped in the first half of November and recovered after. Its signups are too few to judge conversion.",
-      "linkedin_sessions_two_weeks_before": 703,
-      "linkedin_sessions_during": 524,
-      "linkedin_sessions_two_weeks_after": 673
+      "linkedin_sessions_two_weeks_before": 694,
+      "linkedin_sessions_during": 530,
+      "linkedin_sessions_two_weeks_after": 668
     },
     {
       "key": "conference_traffic",
       "type": "expected",
       "start": "2026-09-09",
       "end": "2026-09-11",
-      "what": "The extra visitors during the conference came mainly through the events and direct channels.",
+      "what": "The extra visitors during the conference came mainly through the events and direct channels, and events brought several demo requests.",
       "expected_finding": "Events and direct sessions rose on 9-11 Sep 2026 because of a planned conference. Not a problem.",
       "events_sessions_week_before": 9,
-      "events_sessions_during": 209,
+      "events_sessions_during": 207,
       "direct_sessions_week_before": 454,
-      "direct_sessions_during": 622
+      "direct_sessions_during": 576,
+      "events_demo_requests_during": 5,
+      "events_trial_signups_during": 2
     },
     {
       "key": "mobile_pricing_drop",
@@ -55,8 +57,8 @@
         "trial_button_click_rate": 0.052
       },
       "mobile_after": {
-        "sessions": 3957,
-        "engagement_rate": 0.384,
+        "sessions": 3919,
+        "engagement_rate": 0.391,
         "trial_button_click_rate": 0.0268
       },
       "desktop_before": {
@@ -65,9 +67,9 @@
         "trial_button_click_rate": 0.0697
       },
       "desktop_after": {
-        "sessions": 6063,
-        "engagement_rate": 0.628,
-        "trial_button_click_rate": 0.0661
+        "sessions": 6073,
+        "engagement_rate": 0.631,
+        "trial_button_click_rate": 0.0725
       },
       "mobile_monthly_range_before": {
         "engagement_rate": [
@@ -81,12 +83,12 @@
       },
       "mobile_monthly_range_after": {
         "engagement_rate": [
-          0.378,
-          0.389
+          0.38,
+          0.405
         ],
         "trial_button_click_rate": [
-          0.0228,
-          0.0329
+          0.024,
+          0.0288
         ]
       }
     },

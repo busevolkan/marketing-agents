@@ -356,12 +356,39 @@ def test_arka_scale_signing_date_is_the_same_everywhere() -> None:
     signed = ACCOUNTS["arka"]["plan_history"][-1]["as_of"]
     for doc, _ in find(r"Arka signed Scale for all four brands this week"):
         assert doc.day.isocalendar()[:2] == signed.isocalendar()[:2], doc.path
-    for doc, _ in find(r"(?:Arka signed Scale for all four brands this month|Scale upgrade for four brands landed this month)"):
+    for doc, _ in find(r"Arka signed Scale for all four brands this month"):
         assert (doc.day.year, doc.day.month) == (signed.year, signed.month), doc.path
+    for doc, m in find(r"Scale upgrade for four brands landed in (\w+)"):
+        assert m.group(1) == signed.strftime("%B"), doc.path
     for doc, _ in find(r"thank you for signing the Scale agreement last week"):
         assert (doc.day - timedelta(days=7)).isocalendar()[:2] == signed.isocalendar()[:2], doc.path
     for doc, m in find(r"Signed Scale for all four brands in (\w+)"):
         assert m.group(1) == signed.strftime("%B"), doc.path
+
+
+def test_arka_upgrade_matches_c11_c12_slack_and_the_metrics() -> None:
+    upgrade = ACCOUNTS["arka"]["upgrade"]
+    signed, old, new = upgrade["signed_week_of"], upgrade["from"], upgrade["to"]
+    assert signed.weekday() == 0, "signed_week_of should be a Monday"
+    assert old["eur_per_month"] == PLANS["growth"]["price_eur_per_month"]
+    assert new["eur_per_month"] >= PLANS["scale"]["price_from_eur_per_month"]
+    assert plan_at(ACCOUNTS["arka"], CALLS["C11"].day) == old["plan"] and plan_at(ACCOUNTS["arka"], CALLS["C12"].day) == new["plan"]
+    # C11 (before signing): the Scale estimate covers the agreed price.
+    m = re.search(r"in the range of ([\d,]+) to ([\d,]+) euros a month", CALLS["C11"].text)
+    assert number(m.group(1)) <= new["eur_per_month"] <= number(m.group(2))
+    assert CALLS["C11"].day < signed
+    # C12 (after signing): signed "last week".
+    find(r"thank you for signing the Scale agreement last week", [CALLS["C12"]])
+    assert (CALLS["C12"].day - timedelta(days=7)).isocalendar()[:2] == signed.isocalendar()[:2]
+    # Slack: signed "this week", and the upgrade landed in the month its MRR starts.
+    for doc, _ in find(r"Arka signed Scale for all four brands this week", SLACK):
+        assert doc.day.isocalendar()[:2] == signed.isocalendar()[:2], doc.path
+    for doc, m in find(r"Arka's Scale upgrade for four brands landed in (\w+)", SLACK):
+        assert m.group(1) == date.fromisoformat(f"{upgrade['mrr_from_month']}-01").strftime("%B"), doc.path
+    # Metrics: November expansion MRR is the usual 1.65 to 1.95% of starting MRR plus Arka's upgrade.
+    row = next(r for r in read_csv("data/metrics/monthly_revenue.csv") if r["month"] == upgrade["mrr_from_month"])
+    usual = (int(row["expansion_mrr_eur"]) - (new["eur_per_month"] - old["eur_per_month"])) / int(row["starting_mrr_eur"])
+    assert 0.0165 <= usual <= 0.0195, f"expansion without Arka is {usual:.4f} of starting MRR"
 
 
 def test_people_and_roles_match_facts_everywhere_they_are_named() -> None:

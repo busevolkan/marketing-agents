@@ -29,7 +29,7 @@
       "start": "2026-11-02",
       "end": "2026-11-15",
       "what": "LinkedIn cost per click rose about 35%, then returned to normal.",
-      "expected_finding": "LinkedIn cost per click rose in the first half of November and recovered after. Lead counts per channel are too small (a handful per week) to draw conclusions about cost per lead.",
+      "expected_finding": "LinkedIn cost per click rose in the first half of November and recovered after. The cause is not confirmed; the team suspects year-end competition from bigger advertisers. Lead counts per channel are too small (a handful per week) to draw conclusions about cost per lead.",
       "linkedin_cpc_two_weeks_before": 6.77,
       "linkedin_cpc_during": 8.93,
       "linkedin_cpc_two_weeks_after": 6.73
@@ -40,7 +40,8 @@
       "start": "2026-09-09",
       "end": "2026-09-11",
       "what": "A fictional industry conference: one-off events spend, more website visitors and more demo requests.",
-      "expected_finding": "September events spend, visitors and demo requests rose because of a planned conference. Not a problem."
+      "expected_finding": "September events spend, visitors and demo requests rose because of a planned conference. Part of the extra demand is credited to the events channel. Not a problem.",
+      "events_leads_during": 7
     },
     {
       "key": "seasonality",

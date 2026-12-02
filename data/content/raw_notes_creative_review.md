@@ -17,7 +17,7 @@ creative review, our OWN ads for once (cobbler's children etc)
 what's working
 - product screen recordings w/ voiceover > static feature cards. by a lot on meta, and the same looks true on linkedin from jari's manual check
 - "before / after" style: messy spreadsheet of ad tags -> cutsight element report. people get it instantly
-- customer-style quotes work BUT all our customers are fictional lol -> careful, can't fake testimonials. use "what creative teams tell us" framing or real data only
+- customer-style quotes work BUT we have no customer quotes approved for ads, so no testimonials -> careful, can't make them up. use "what creative teams tell us" framing or real data only
 - short. 15s versions beating 30s versions on meta almost everywhere
 
 what's not

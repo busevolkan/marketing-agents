@@ -2,7 +2,7 @@
 
 > Cutsight is a fictional company created for this portfolio. All data is synthetic or from public datasets.
 
-These are **real companies**. Cutsight's position against them is fictional. The middle column below was checked against each company's own website on 1 December 2026. The source pages, and what each one showed that day, are listed in [`plugins/market-intel/sources.yaml`](../plugins/market-intel/sources.yaml). Prices and features change, so treat them as true only on that date. The market intelligence agent keeps this up to date.
+These are **real companies**. Cutsight's position against them is fictional. The middle column below was checked against each company's own website on 1 December 2026. The source pages, and what each one showed that day, are listed in [`plugins/market-intel/sources.yaml`](../plugins/market-intel/sources.yaml). Prices and features change, so treat them as true only on that date. The market intelligence agent (planned) will keep this up to date.
 
 | Competitor | Website | What its own site says (checked 1 Dec 2026) | Expected overlap with Cutsight (Cutsight's view, not verified) |
 | --- | --- | --- | --- |

@@ -17,7 +17,7 @@ GENERATORS = {
     "evals/generators/generate_reviews.py": ([], ["data/reviews", "evals/answer_keys/reviews"]),
     "evals/generators/generate_metrics.py": ([], ["data/metrics", "evals/answer_keys/metrics"]),
     "evals/generators/generate_web_analytics.py": (["data/metrics"], ["data/web_analytics", "evals/answer_keys/web_analytics"]),
-    "data/build_slack_export.py": ([], ["data/slack"]),
+    "evals/generators/build_slack_export.py": ([], ["data/slack"]),
 }
 
 

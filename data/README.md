@@ -8,5 +8,5 @@
 | [`transcripts/`](transcripts/) | 12 sales and customer success call transcripts |
 | [`metrics/`](metrics/) | 12 months of daily and monthly business metrics |
 | [`web_analytics/`](web_analytics/) | Daily website sessions by channel, landing page and device, with example BigQuery queries |
-| [`slack/`](slack/) | Two months of internal Slack messages, built by [`build_slack_export.py`](build_slack_export.py) |
+| [`slack/`](slack/) | Two months of internal Slack messages, 2 Oct to 1 Dec 2026 |
 | [`content/`](content/) | Notes, drafts and transcripts for the content engine |

@@ -2,7 +2,7 @@
 
 > Cutsight is a fictional company created for this portfolio. All data is synthetic or from public datasets. All people and companies in these files are fictional.
 
-Six pieces of raw material for the content engine skills. They are uneven, like real inputs: some are polished, some are messy notes. Read the status and any rules inside each file before using it.
+Six pieces of raw material for the content engine skills (planned). They are uneven, like real inputs: some are polished, some are messy notes. Read the status and any rules inside each file before using it.
 
 | File | Format |
 | --- | --- |

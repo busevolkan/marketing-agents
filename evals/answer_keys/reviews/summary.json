@@ -59,85 +59,85 @@
   },
   "tiktok_tagging_accuracy_before_after_update": {
     "update_date": "2026-09-15",
-    "before": 6,
-    "after": 26
+    "before": 4,
+    "after": 28,
+    "fix_date": "2026-11-06",
+    "after_fix": 3
   },
   "monthly_mentions": {
     "onboarding_slow": {
-      "2026-06": 11,
-      "2026-07": 5,
-      "2026-08": 12,
-      "2026-09": 10,
-      "2026-10": 8,
-      "2026-11": 10
+      "2026-06": 7,
+      "2026-07": 10,
+      "2026-08": 11,
+      "2026-09": 9,
+      "2026-10": 11,
+      "2026-11": 8
     },
     "element_reports_love": {
       "2026-06": 12,
-      "2026-07": 11,
-      "2026-08": 16,
-      "2026-09": 22,
-      "2026-10": 15,
-      "2026-11": 12
+      "2026-07": 8,
+      "2026-08": 19,
+      "2026-09": 18,
+      "2026-10": 17,
+      "2026-11": 14
     },
     "starter_pricing_confusion": {
-      "2026-06": 8,
-      "2026-07": 9,
-      "2026-08": 2,
-      "2026-09": 7,
-      "2026-10": 6,
-      "2026-11": 4
+      "2026-06": 4,
+      "2026-07": 7,
+      "2026-08": 6,
+      "2026-09": 8,
+      "2026-10": 5,
+      "2026-11": 6
     },
     "tiktok_tagging_accuracy": {
       "2026-06": 2,
-      "2026-07": 2,
-      "2026-08": 2,
+      "2026-08": 1,
       "2026-09": 5,
-      "2026-10": 13,
-      "2026-11": 8
+      "2026-10": 18,
+      "2026-11": 6
     },
     "briefs_save_time": {
-      "2026-06": 14,
-      "2026-07": 9,
-      "2026-08": 10,
-      "2026-09": 12,
-      "2026-10": 8,
-      "2026-11": 7
+      "2026-06": 12,
+      "2026-07": 2,
+      "2026-08": 9,
+      "2026-09": 10,
+      "2026-10": 17,
+      "2026-11": 10
     },
     "fatigue_alerts_useful": {
-      "2026-06": 5,
-      "2026-07": 5,
-      "2026-08": 4,
-      "2026-09": 8,
-      "2026-10": 7,
-      "2026-11": 11
-    },
-    "static_tagging_weak": {
-      "2026-06": 7,
-      "2026-07": 3,
-      "2026-08": 4,
-      "2026-09": 3,
-      "2026-10": 3,
-      "2026-11": 8
-    },
-    "csm_support_praise": {
-      "2026-06": 6,
+      "2026-06": 8,
       "2026-07": 4,
       "2026-08": 5,
-      "2026-09": 9,
-      "2026-10": 3,
-      "2026-11": 5
+      "2026-09": 4,
+      "2026-10": 12,
+      "2026-11": 7
+    },
+    "static_tagging_weak": {
+      "2026-06": 4,
+      "2026-07": 8,
+      "2026-08": 5,
+      "2026-09": 5,
+      "2026-10": 6
+    },
+    "csm_support_praise": {
+      "2026-06": 4,
+      "2026-07": 4,
+      "2026-08": 6,
+      "2026-09": 6,
+      "2026-10": 5,
+      "2026-11": 7
     }
   },
   "plans_per_theme": {
     "onboarding_slow": {
-      "Growth": 31,
-      "Starter": 17,
-      "Scale": 8
+      "Starter": 29,
+      "Growth": 22,
+      "Scale": 5
     },
     "element_reports_love": {
-      "Scale": 13,
-      "Growth": 42,
-      "Starter": 33
+      "Starter": 39,
+      "Growth": 40,
+      "Scale": 9
     },
     "starter_pricing_confusion": {
       "Starter": 36
@@ -147,17 +147,17 @@
       "Scale": 3
     },
     "briefs_save_time": {
-      "Growth": 58,
-      "Scale": 2
+      "Growth": 57,
+      "Scale": 3
     },
     "fatigue_alerts_useful": {
-      "Growth": 34,
-      "Scale": 6
+      "Growth": 36,
+      "Scale": 4
     },
     "static_tagging_weak": {
-      "Growth": 20,
-      "Starter": 6,
-      "Scale": 2
+      "Scale": 3,
+      "Starter": 10,
+      "Growth": 15
     },
     "csm_support_praise": {
       "Growth": 20,
@@ -166,24 +166,24 @@
     }
   },
   "edge_cases": {
-    "non_english": 8,
     "short_no_theme": 12,
-    "switched_from_competitor": 6,
     "rating_mismatch": 3,
-    "duplicate": 2
+    "non_english": 8,
+    "duplicate": 2,
+    "switched_from_competitor": 6
   },
   "reviews_with_two_or_more_themes": 74,
   "reviews_with_no_planted_theme": 100,
   "rating_distribution": {
-    "1": 12,
-    "2": 47,
-    "3": 80,
-    "4": 140,
-    "5": 119
+    "1": 17,
+    "2": 44,
+    "3": 86,
+    "4": 131,
+    "5": 120
   },
   "plan_distribution": {
-    "Growth": 228,
-    "Scale": 48,
-    "Starter": 122
+    "Starter": 140,
+    "Growth": 212,
+    "Scale": 46
   }
 }

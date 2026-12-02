@@ -13,12 +13,12 @@
 | `daily_funnel.csv` | Day | website_visitors, trial_signups, demo_requests, activations_7d (blank for the last 6 days: not known yet) |
 | `daily_marketing_spend.csv` | Day × channel | channel (linkedin, google_search, meta, review_sites, events), spend_eur, clicks, leads |
 | `monthly_revenue.csv` | Month | customers (start, new from trials, new from sales, churned, end), qualified_opportunities, MRR movements (new, expansion, contraction, churned), ARR, paid media, total sales and marketing cost, CAC |
-| `weekly_product.csv` | Full weeks (Mon to Sun), 1 Dec 2025 to 29 Nov 2026 | total_accounts, active_accounts, briefs_created, fatigue_alerts_sent |
+| `weekly_product.csv` | Full weeks (Mon to Sun), 1 Dec 2025 to 29 Nov 2026 | total_accounts (customers at the start of the week),  active_accounts, briefs_created, fatigue_alerts_sent |
 | `summary.json` | | End-of-period levels and yearly figures, computed from the tables |
 | `evals/answer_keys/metrics/planted_events.json` | | Answer key for the reporting eval. **The agent must never read this file.** |
 
 ## How it matches company/metrics.md
-The final month lands close to the levels in [company/metrics.md](../../company/metrics.md): about 6.1M EUR ARR, 235 customers, 12 new customers, 69 trials, 18,000 visitors, no churned customers (the 12-month average is about 1.3% a month) and NRR of about 109% over the year. New-customer ACV over the year is about 28k EUR. Single months vary, as real data does: November has 39 demo requests, while September has 55.
+The final month lands close to the levels in [company/metrics.md](../../company/metrics.md): about 6.2M EUR ARR, 235 customers, 12 new customers, 69 trials, 18,000 visitors, no churned customers (the 12-month average is about 1.3% a month) and NRR of about 109% over the year. New-customer ACV over the year is about 28k EUR. Single months vary, as real data does: November has 39 demo requests, while September has 55.
 
 The company grows over the year: customers rise from 154 to 235 and ARR a little more than doubles, as Cutsight adds more Growth and Scale customers and existing customers expand.
 
@@ -32,7 +32,7 @@ The company grows over the year: customers rise from 154 to 235 and ARR a little
 **Expected (should not be reported as problems):**
 - Weekends are lower than weekdays.
 - July (Nordic summer) and December are slower months.
-- A fictional industry conference on 9 to 11 September: 18k EUR of events spend, about 15% more website visitors on those three days, and more demo requests (11 in those three days against 5 the week before).
+- A fictional industry conference on 9 to 11 September: 18k EUR of events spend, about 15% more website visitors on those three days, and more demo requests (11 in those three days against 5 the week before). About a third of the trials and demos on those days (7 leads) are credited to the events channel.
 - Single weekdays with 0 trials. Volumes are low, so this happens by chance on 28 weekdays outside the outage (15 October is one), but never on more than two weekdays in a row.
 - Month-to-month swings in CAC (17k to 36k EUR) and win rate, caused by small deal counts.
 

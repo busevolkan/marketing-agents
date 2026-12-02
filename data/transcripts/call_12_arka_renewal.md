@@ -4,7 +4,7 @@ date: 2026-11-25
 account: Arka Apparel Group
 segment: Fashion
 plan: Scale (signed)
-call_type: Renewal and upgrade
+call_type: Upgrade kickoff
 duration_minutes: 30
 attendees:
   - Leyla Aydın, VP Marketing, Arka Apparel Group

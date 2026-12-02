@@ -160,12 +160,20 @@ def main() -> None:
         # 3. Trials and demos. Paid channels get exactly their leads; the rest go to unpaid channels.
         signups = ["trial_signups"] * int(f["trial_signups"]) + ["demo_requests"] * int(f["demo_requests"])
         rng.shuffle(signups)
+        # Event leads come mostly from people who met the team at a stand, so they are demo requests where possible.
+        event_kinds = []
+        for _ in range(leads["events"]):
+            kind = "demo_requests" if "demo_requests" in signups else "trial_signups"
+            signups.remove(kind)
+            event_kinds.append(kind)
         owner: list[str] = []
-        for ch in PAID + ["events"]:
+        for ch in PAID:
             owner += [ch] * leads[ch]
         unpaid_weights = [sessions[c] * UNPAID_CONVERSION_WEIGHT[c] for c in UNPAID]
         for _ in range(len(signups) - len(owner)):
             owner.append(rng.choices(UNPAID, weights=unpaid_weights)[0])
+        signups = event_kinds + signups
+        owner = ["events"] * leads["events"] + owner
         for kind, ch in zip(signups, owner):
             options = [(dev, page) for dev in DEVICES for page in PAGES
                        if cells[(day, ch, dev, page)]["sessions"]
@@ -276,12 +284,14 @@ def main() -> None:
              "linkedin_sessions_during": total(by_channel, li, "sessions", *LINKEDIN_SPIKE),
              "linkedin_sessions_two_weeks_after": total(by_channel, li, "sessions", *li_after)},
             {"key": "conference_traffic", "type": "expected", "start": CONFERENCE[0].isoformat(), "end": CONFERENCE[1].isoformat(),
-             "what": "The extra visitors during the conference came mainly through the events and direct channels.",
+             "what": "The extra visitors during the conference came mainly through the events and direct channels, and events brought several demo requests.",
              "expected_finding": "Events and direct sessions rose on 9-11 Sep 2026 because of a planned conference. Not a problem.",
              "events_sessions_week_before": total(by_channel, lambda i, d_: i == "events", "sessions", *conf_week_before),
              "events_sessions_during": total(by_channel, lambda i, d_: i == "events", "sessions", *CONFERENCE),
              "direct_sessions_week_before": total(by_channel, lambda i, d_: i == "direct", "sessions", *conf_week_before),
-             "direct_sessions_during": total(by_channel, lambda i, d_: i == "direct", "sessions", *CONFERENCE)},
+             "direct_sessions_during": total(by_channel, lambda i, d_: i == "direct", "sessions", *CONFERENCE),
+             "events_demo_requests_during": total(by_channel, lambda i, d_: i == "events", "demo_requests", *CONFERENCE),
+             "events_trial_signups_during": total(by_channel, lambda i, d_: i == "events", "trial_signups", *CONFERENCE)},
             {"key": "mobile_pricing_drop", "type": "anomaly", "start": MOBILE_PRICING_DROP_FROM.isoformat(), "end": END.isoformat(),
              "what": "From 1 Sep 2026, mobile sessions landing on /pricing have a lower engagement rate and trial button click rate. Desktop is unchanged.",
              "expected_finding": "Mobile /pricing engagement and trial button clicks per session dropped from September 2026 while desktop /pricing stayed steady, which points to a mobile problem on the pricing page.",

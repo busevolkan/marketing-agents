@@ -12,6 +12,7 @@
 | Creative volume | 30+ new ads a month |
 | Region | Nordics, DACH, UK, Netherlands |
 | Buying trigger | Rising CPAs, creative fatigue, new funding, hiring a head of growth, moving creative in-house |
+| Possible fit | Brands spending 20k to 50k EUR a month: Starter customers, often Meta only. Good if they stay on Meta; a churn risk once most of their spend moves to TikTok |
 | Poor fit | Brands under 20k EUR / month spend, B2B companies, brands running only search ads |
 
 ## Personas

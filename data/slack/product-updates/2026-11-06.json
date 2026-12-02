@@ -20,12 +20,12 @@
         "name": "tada",
         "count": 6,
         "users": [
-          "U01MATTI",
           "U02NINA",
-          "U03JARI",
           "U04EVA",
-          "U05LENA",
-          "U06OMAR"
+          "U06OMAR",
+          "U07SOFIA",
+          "U09INES",
+          "U10AKSELI"
         ]
       }
     ]
@@ -42,8 +42,8 @@
         "name": "heart",
         "count": 2,
         "users": [
-          "U01MATTI",
-          "U02NINA"
+          "U03JARI",
+          "U08TOMAS"
         ]
       }
     ]

@@ -2,7 +2,7 @@
 
 > Cutsight is a fictional company created for this portfolio. All data is synthetic or from public datasets.
 
-Every skill and agent runs these checks before it finishes. If a check fails, fix the output; don't just report the failure.
+Every skill and agent (planned) will run these checks before it finishes. If a check fails, fix the output; don't just report the failure.
 
 ## Content
 - [ ] The first sentence (or slide title) states the main point.

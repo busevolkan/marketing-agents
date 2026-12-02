@@ -11,11 +11,11 @@
         "name": "tada",
         "count": 5,
         "users": [
-          "U01MATTI",
-          "U02NINA",
           "U03JARI",
-          "U04EVA",
-          "U05LENA"
+          "U05LENA",
+          "U06OMAR",
+          "U08TOMAS",
+          "U10AKSELI"
         ]
       }
     ]
@@ -32,9 +32,9 @@
         "name": "+1",
         "count": 3,
         "users": [
-          "U01MATTI",
           "U02NINA",
-          "U03JARI"
+          "U09INES",
+          "U10AKSELI"
         ]
       }
     ]
