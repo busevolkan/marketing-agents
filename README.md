@@ -1,5 +1,6 @@
 # marketing-agents
 
+[![Tests](https://github.com/busevolkan/marketing-agents/actions/workflows/tests.yml/badge.svg)](https://github.com/busevolkan/marketing-agents/actions/workflows/tests.yml)
 ![Fictional company](https://img.shields.io/badge/company-fictional-lightgrey)
 
 Claude Code skills and agents for marketing and customer teams, all running on one fictional B2B SaaS company: **Cutsight**, a creative analytics platform for B2C brands.
