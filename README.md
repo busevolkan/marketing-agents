@@ -12,7 +12,7 @@ Claude Code skills and agents for marketing and customer teams, all running on o
 
 | Workflow | What it does | Type | Status |
 | --- | --- | --- | --- |
-| Content engine | Copywriting and repurposing (notes or transcripts into blog drafts, social posts, email sequences, video scripts), following one brand guide | Skills | Planned |
+| Content engine | Copywriting and repurposing (notes or transcripts into blog drafts, social posts, email sequences, video scripts), following one brand guide | Skills | In progress: [webinar to social](docs/webinar-to-social.md) done |
 | Customer insights | Turns reviews and call transcripts into themes and action items, with every insight linked to its source | Agent | Planned |
 | Reporting | Weekly metrics summary, slides and action items, produced on a schedule | Agent | Planned |
 | Market intelligence | Competitor and trend briefs with sources, plus a company-level prospect list | Agent | Planned |

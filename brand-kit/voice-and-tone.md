@@ -36,3 +36,32 @@ A sharp creative strategist who also knows the numbers. Confident, never loud. S
 | Sales deck | Confident and concrete | 1 idea per slide, under 30 words per slide | Lead each slide with the takeaway as the title. |
 | Reports (internal) | Neutral and precise | As long as the findings need | Summary first. Numbers in tables. Clear owners for actions. |
 | Video scripts | Energetic, spoken English | 30 to 60 seconds | Hook in the first 2 seconds. Short sentences. |
+
+## Social by channel
+Rules for social posts. They add detail to the LinkedIn row above and cover Instagram and X. Formats are in [templates/social.md](templates/social.md).
+
+### LinkedIn
+- **Tone:** thought leadership. Direct and a little bold.
+- **Length:** 80 to 200 words.
+- **Shape:** open with the finding and a number. Up to 3 bullets with specifics. End with one question or one CTA.
+- Avoid: "excited to share", question hooks (opening with a question).
+
+### Instagram carousel
+- **Tone:** warm. Speaks to "you", the creative team.
+- **Shape:** 3 to 5 slides, with the text for each slide. Slide 1 is one bold line or a number.
+- **Caption:** under 125 words. Up to 2 emojis. 3 to 5 hashtags at the end. A soft CTA, such as "save this for your next brief".
+- Avoid: stock phrases such as "Swipe to learn more".
+
+### Instagram story
+- **Shape:** 2 to 4 frames, under 12 words per frame.
+- One sticker idea (a poll or a question). A link sticker on the last frame.
+
+### X
+- **Tone:** sounds like a real person posting. Casual, first person ("we"). Dry humour is fine. No hype.
+- **Thread:** 3 to 6 posts. **Single post:** one post.
+- Each post under 280 characters. 0 to 1 hashtags and at most 1 emoji per post.
+- Write as "we, the people who look at these ads every day", from what we see, not as a brand announcing things.
+- One observation per post, in plain words. No quotation marks in X single posts, and at most one short quote in an X thread; the proof lives in the Insights section.
+- Start from a moment a creative team recognises: a disagreement, a mistake, a surprise.
+- End with a real question, or nothing. Never a link plus a question, never hashtag strings.
+- Humour comes from honesty, never at someone's expense.
